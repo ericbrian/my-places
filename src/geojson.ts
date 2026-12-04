@@ -174,6 +174,19 @@ const geoJson: FeatureCollection<Point> = {
     {
         'type': 'Feature',
         'properties': {
+            'place': 'Atlanta, Georgia',
+            'localname': null,
+            'placeType': 'Future',
+            'description': `🤞 Future Location. Planned work trip to Atlanta, Georgia in the Greater Atlanta Metro Area.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-84.3880, 33.7490],
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
             'place': 'Bakersfield, California',
             'localname': null,
             'placeType': 'Travel',
@@ -871,6 +884,19 @@ const geoJson: FeatureCollection<Point> = {
         'geometry': {
             'type': 'Point',
             'coordinates': [-115.13983, 36.169941,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Leeds, England',
+            'localname': null,
+            'placeType': 'Future',
+            'description': `🤞 Future Location. Planned trip to Leeds in West Yorkshire, United Kingdom, a vibrant cultural and historic city known for its Victorian arcades, Royal Armouries Museum, and proximity to the Yorkshire Dales.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-1.5486, 53.8013],
         }
     },
     {
@@ -1924,6 +1950,19 @@ const geoJson: FeatureCollection<Point> = {
         'geometry': {
             'type': 'Point',
             'coordinates': [8.350718, 49.634137,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'York, England',
+            'localname': null,
+            'placeType': 'Future',
+            'description': `🤞 Future Location. Planned trip to York in North Yorkshire, United Kingdom, a historic walled city renowned for York Minster, the medieval Shambles, and its Roman and Viking heritage.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-1.0803, 53.9583],
         }
     },
     {
