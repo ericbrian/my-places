@@ -1,115 +1,35 @@
 import type { FeatureCollection, Point } from "geojson";
 
-const geoJson: FeatureCollection<Point> = {
+export interface PlaceProperties {
+    place: string;
+    /** Sort key in "Country, City[, Additional Specificity]" format (US: "United States, State, City[, Additional Specificity]"), used by `npm run sort-places`. */
+    sortBy: string;
+    localname: string | null;
+    placeType: 'Home' | 'Work' | 'Travel' | 'Future' | 'Birth';
+    description: string;
+}
+
+const geoJson: FeatureCollection<Point, PlaceProperties> = {
     "type": "FeatureCollection",
     "features": [{
         'type': 'Feature',
         'properties': {
-            'place': 'Accra, Ghana',
-            'localname': null,
+            'place': 'Tirana, Albania',
+            'sortBy': 'Albania, Tirana',
+            'localname': 'Tiranë',
             'placeType': 'Future',
-            'description': `🤞 Future Location. I have a longstanding interest in visiting Ghana, inspired by conversations with a former neighbor from Neuhofen who was originally from this country.`
+            'description': `🤞 Future Location. Albania's vibrant capital, known for its colorful Ottoman and Soviet-era architecture, bustling Skanderbeg Square, and proximity to stunning mountain landscapes.`
         },
         'geometry': {
             'type': 'Point',
-            'coordinates': [-0.18696, 5.60371,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Agra, India',
-            'localname': 'आगरा',
-            'placeType': 'Future',
-            'description': `🤞 Future Location. I am particularly interested in experiencing the Taj Mahal, one of the world's most iconic monuments, especially during moonlight viewing hours.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [78.042068, 27.173891,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'al-Kobar, Saudi Arabia',
-            'localname': 'الخبر المملكة العربية السعودية',
-            'placeType': 'Work',
-            'description': `During the First Gulf War, I was stationed here while employed by Agusta Aerospace, managing financial operations for personnel supporting aircraft maintenance operations.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [50.197138, 26.217191,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Albany, New York',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `Visited this state capital during a travel excursion with Ute and Michael.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-73.755912, 42.651897,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Alexandria, Virginia',
-            'localname': null,
-            'placeType': 'Home',
-            'description': `A historic city on the Potomac River, located just south of Washington, DC. Known for its well-preserved Old Town district featuring brick sidewalks and 18th- and 19th-century architecture.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-77.046921, 38.804836,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Altrip, Germany',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `A small town near the Rhine River with family historical significance. The location previously housed a family-owned restaurant and includes camping areas near the riverfront.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [8.494974, 49.431436,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Amsterdam, Netherlands',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `Visited multiple times as part of school band performances at the Bloemencorso Bollenstreek, one of the world's largest flower parades. This annual event occurs in late April, with a route from Noordwijk to Haarlem.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [4.895168, 52.370216,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Andechs, Germany',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `Home to the historic Klosterbrauerei Andechs monastery, visited as part of an educational excursion led by Dr. Schmalzbauer for German language studies.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [11.18525, 47.97487,]
+            'coordinates': [19.8187, 41.3275],
         }
     },
     {
         'type': 'Feature',
         'properties': {
             'place': 'Andorra la Vella, Andorra',
+            'sortBy': 'Andorra, Andorra la Vella',
             'localname': null,
             'placeType': 'Future',
             'description': `🤞 Future Location. Interested in visiting the Caldea Spa Center, a comprehensive thermal spring complex featuring indoor and outdoor pools, hydrotherapy facilities, Turkish baths, and massage services.`
@@ -122,150 +42,330 @@ const geoJson: FeatureCollection<Point> = {
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Annapolis, Maryland',
-            'localname': null,
-            'placeType': 'Work',
-            'description': `Attended a corporate IT department meeting in this historic Maryland capital city.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-76.492183, 38.978445,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Antigua, Guatemala ',
+            'place': 'Buenos Aires, Argentina',
+            'sortBy': 'Argentina, Buenos Aires',
             'localname': null,
             'placeType': 'Future',
-            'description': `🤞 Future Location. A small city surrounded by volcanoes in southern Guatemala, renowned for its preserved Spanish colonial architecture. Many buildings have been restored following the 1773 earthquake that ended Antigua's 200-year period as Guatemala's colonial capital.`
+            'description': `🤞 Future Location. Argentina's capital city, known for its European-influenced architecture and rich cultural heritage.`
         },
         'geometry': {
             'type': 'Point',
-            'coordinates': [-90.7338202, 14.5591442,]
+            'coordinates': [-58.4332985, -34.6158238,]
         }
     },
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Arlington, Virginia',
-            'localname': null,
-            'placeType': 'Work',
-            'description': `Primary work location in the Washington, DC metropolitan area.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-77.1123516, 38.8829587,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Athens, Greece',
-            'localname': 'Αθήνα',
-            'placeType': 'Future',
-            'description': `🤞 Future Location. The historic capital of Greece, home to numerous ancient monuments and archaeological sites.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [23.7383394, 37.9908372,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Atlanta, Georgia',
-            'localname': null,
-            'placeType': 'Future',
-            'description': `🤞 Future Location. Planned work trip to Atlanta, Georgia in the Greater Atlanta Metro Area.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-84.3880, 33.7490],
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Bakersfield, California',
+            'place': 'Salzburg, Austria',
+            'sortBy': 'Austria, Salzburg',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Visited family members residing in this Central Valley community.`
+            'description': `Historic Austrian city known for its baroque architecture and as the birthplace of Mozart. Visited for tourism and entertainment venues.`
         },
         'geometry': {
             'type': 'Point',
-            'coordinates': [-119.018712, 35.373292,]
+            'coordinates': [13.05501, 47.80949,]
         }
     },
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Baltimore, Maryland',
+            'place': 'Brussels, Belgium',
+            'sortBy': 'Belgium, Brussels',
+            'localname': 'Bruxelles',
+            'placeType': 'Work',
+            'description': `Location of the Agusta Aerospace branch headquarters, visited multiple times for business operations.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [4.351721, 50.850346,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Liege, Belgium',
+            'sortBy': 'Belgium, Liege',
+            'localname': 'Lüttich/Liège',
+            'placeType': 'Work',
+            'description': `Business travel destination for Agusta Aerospace partnership meetings with TeamCo at the local airport.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [5.579666, 50.632557,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Gaborone, Botswana',
+            'sortBy': 'Botswana, Gaborone',
+            'localname': null,
+            'placeType': 'Future',
+            'description': `🤞 Future Location. The capital and largest city of Botswana.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [25.92314, -24.6282,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Vancouver, Canada',
+            'sortBy': 'Canada, Vancouver',
             'localname': null,
             'placeType': 'Travel',
-            'description': `The Inner Harbor is located at the mouth of Jones Falls, creating the wide and short northwest branch of the Patapsco River. The district includes any water west of a line drawn between the foot of President Street and the American Visionary Art Museum. Visited this historic waterfront district during multiple trips to the area.`
+            'description': `Major Canadian west coast city visited during family travels.`
         },
         'geometry': {
             'type': 'Point',
-            'coordinates': [-76.6171139, 39.2827433,]
+            'coordinates': [-123.120738, 49.282729,]
         }
     },
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Bangkok, Thailand',
-            'localname': 'กรุงเทพมหานคร',
-            'placeType': 'Future',
-            'description': `🤞 Future Location. Interested in exploring Thailand's vibrant capital city as an introduction to the country.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [100.50176, 13.75633,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Bari, Italy',
+            'place': 'San José, Costa Rica',
+            'sortBy': 'Costa Rica, San José',
             'localname': null,
             'placeType': 'Future',
-            'description': `🤞 Future Location. One of the most significant cities in southern Italy, located on the Adriatic Sea coast.`
+            'description': `🤞 Future Location. The capital and largest city of Costa Rica.`
         },
         'geometry': {
             'type': 'Point',
-            'coordinates': [16.8120405, 41.1114853,]
+            'coordinates': [-84.1483645, 9.9356284,]
         }
     },
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Bath, England',
+            'place': 'Dubrovnik, Croatia',
+            'sortBy': 'Croatia, Dubrovnik',
             'localname': null,
             'placeType': 'Future',
-            'description': `🤞 Future Location. A historic spa city in Somerset, England, known for its Roman-built baths and Georgian architecture.`
+            'description': `🤞 Future Location. Known as the "Pearl of the Adriatic," I'm eager to walk along its ancient city walls and explore the well-preserved medieval Old Town.`
         },
         'geometry': {
             'type': 'Point',
-            'coordinates': [-2.35968, 51.3781,]
+            'coordinates': [18.0944, 42.6488]
         }
     },
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Belfast, Northern Ireland',
-            'localname': 'Béal Feirste',
+            'place': 'Carlsbad, Czechia',
+            'sortBy': 'Czechia, Carlsbad',
+            'localname': 'Karlovy Vary',
             'placeType': 'Future',
-            'description': `🤞 Future Location. The capital and largest city of Northern Ireland.`
+            'description': `🤞 Future Location. The most visited spa town in the Czech Republic, featuring numerous hot springs. The historic city center and spa cultural landscape are protected as an urban monument reservation.`
         },
         'geometry': {
             'type': 'Point',
-            'coordinates': [-5.93012, 54.59728,]
+            'coordinates': [12.8752562, 50.2244427,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Prague, Czechia',
+            'sortBy': 'Czechia, Prague',
+            'localname': 'Praha',
+            'placeType': 'Future',
+            'description': `🤞 Future Location. The capital city of the Czech Republic, known for its Old Town Square, colorful baroque buildings, and medieval Astronomical Clock.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [14.3255419, 50.0598058,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Nakskov, Denmark',
+            'sortBy': 'Denmark, Nakskov',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `Danish town on the island of Lolland, visited during personal travels.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [11.143724, 54.833406,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Helsinki, Finland',
+            'sortBy': 'Finland, Helsinki',
+            'localname': null,
+            'placeType': 'Future',
+            'description': `🤞 Future Location. Finland's capital, notable for its distinctive architecture and temperate climate, with summer temperatures rarely exceeding the low 20s Celsius.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [24.93837, 60.16985,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Colmar, France',
+            'sortBy': 'France, Colmar',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `A picturesque town in the Alsace region of France, known for its well-preserved medieval and early Renaissance architecture. Visited with my schools marching band.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [7.3530502, 48.0783803,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Heillecourt, France',
+            'sortBy': 'France, Heillecourt',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `Partner city of Neuhofen, visited as part of cultural exchange initiatives with Ute and Michael.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [6.0580735, 48.657881,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Metz, France',
+            'sortBy': 'France, Metz',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `Historic city in northeastern France visited as part of school band performances.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [6.175716, 49.119309,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Nancy, France',
+            'sortBy': 'France, Nancy',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `A riverfront city in northeastern France's Grand Est region, known for its late baroque and art nouveau landmarks from its time as capital of the Duchy of Lorraine. The focal point is the 18th-century Place Stanislas with gilded wrought-iron gates and rococo fountains. Visited with school band.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [6.184417, 48.692054,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Paris, France',
+            'sortBy': 'France, Paris',
+            'localname': null,
+            'placeType': 'Future',
+            'description': `🤞 Future Location. France's capital, renowned for its art, fashion, gastronomy, and culture.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [2.35222, 48.85661,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Saint-Avold, France',
+            'sortBy': 'France, Saint-Avold',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `Home to Europe's largest US World War II military cemetery, the Lorraine American Cemetery and Memorial, containing the graves of 10,489 American soldiers who died during World War II.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [6.91642, 49.0962607,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Strasbourg, France',
+            'sortBy': 'France, Strasbourg',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `Historic city featuring a remarkable cathedral. Capital of the Alsace region.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [7.752111, 48.573405,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Wissembourg, France',
+            'sortBy': 'France, Wissembourg',
+            'localname': 'Weißenburg',
+            'placeType': 'Travel',
+            'description': `Picturesque town in Alsace near the German border.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [7.94454, 49.036858,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Altrip, Germany',
+            'sortBy': 'Germany, Altrip',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `A small town near the Rhine River with family historical significance. The location previously housed a family-owned restaurant and includes camping areas near the riverfront.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [8.494974, 49.431436,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Andechs, Germany',
+            'sortBy': 'Germany, Andechs',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `Home to the historic Klosterbrauerei Andechs monastery, visited as part of an educational excursion led by Dr. Schmalzbauer for German language studies.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [11.18525, 47.97487,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Dürkheimer Fass, Bad Dürkheim, Germany',
+            'sortBy': 'Germany, Bad Dürkheim, Dürkheimer Fass',
+            'localname': 'Dürkheimer Riesenfass',
+            'placeType': 'Travel',
+            'description': `A giant wine barrel landmark and restaurant (Riesenfass) on the Brühlwiesen in Bad Dürkheim along the German Wine Route. Visited area many times during regional travels.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [8.169167, 49.464889],
         }
     },
     {
         'type': 'Feature',
         'properties': {
             'place': 'Berlin, Germany',
+            'sortBy': 'Germany, Berlin',
             'localname': null,
             'placeType': 'Future',
             'description': `🤞 Future Location. Germany's capital and largest city, a major cultural and historical center that has undergone significant transformation since reunification.`
@@ -279,6 +379,7 @@ const geoJson: FeatureCollection<Point> = {
         'type': 'Feature',
         'properties': {
             'place': 'Bernau am Chiemsee & Lake Chiemsee, Germany',
+            'sortBy': 'Germany, Bernau am Chiemsee, Lake Chiemsee',
             'localname': null,
             'placeType': 'Travel',
             'description': `A vacation destination visited during childhood, located at Bavaria's largest lake.`
@@ -291,20 +392,8 @@ const geoJson: FeatureCollection<Point> = {
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Boulder, Colorado',
-            'localname': null,
-            'placeType': 'Work',
-            'description': `Attended a professional team conference here. I have a vivid memory of a major snowstorm where my friend and former boss, Paul, picked us up in his car to get us safely to the conference center. It turned a work trip into quite an adventure!`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-105.270546, 40.014986,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
             'place': 'Bonn, Germany',
+            'sortBy': 'Germany, Bonn',
             'localname': null,
             'placeType': 'Work',
             'description': `Conducted business operations at the US Embassy while employed by Agusta Aerospace.`
@@ -317,137 +406,8 @@ const geoJson: FeatureCollection<Point> = {
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Boston, Massachusetts',
-            'localname': null,
-            'placeType': 'Work',
-            'description': `Attended a professional conference in this historic Massachusetts capital with my former coworker, Sally.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-71.05888, 42.360083,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Brussels, Belgium',
-            'localname': 'Bruxelles',
-            'placeType': 'Work',
-            'description': `Location of the Agusta Aerospace branch headquarters, visited multiple times for business operations.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [4.351721, 50.850346,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Buenos Aires, Argentina',
-            'localname': null,
-            'placeType': 'Future',
-            'description': `🤞 Future Location. Argentina's capital city, known for its European-influenced architecture and rich cultural heritage.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-58.4332985, -34.6158238,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Cape Coral, Florida',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `A vacation destination on Florida's Gulf Coast I visited with Ute and Michael.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-81.949533, 26.562854,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Cardiff, Wales',
-            'localname': 'Caerdydd',
-            'placeType': 'Future',
-            'description': `🤞 Future Location. The capital city of Wales, planned as part of a comprehensive tour of the United Kingdom and Ireland.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-3.16809, 51.4837,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Carlsbad, Czechia',
-            'localname': 'Karlovy Vary',
-            'placeType': 'Future',
-            'description': `🤞 Future Location. The most visited spa town in the Czech Republic, featuring numerous hot springs. The historic city center and spa cultural landscape are protected as an urban monument reservation.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [12.8752562, 50.2244427,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Carpinteria, California',
-            'localname': null,
-            'placeType': 'Home',
-            'description': `Residential location in coastal Southern California.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-119.5132741, 34.3899915,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Charlotte Amalie, US Virgin Islands',
-            'localname': null,
-            'placeType': 'Future',
-            'description': `🤞 Future Location. The capital of the US Virgin Islands, known for its pristine beaches, turquoise waters, and Caribbean cuisine.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-64.9391814, 18.3412971,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Chicago, Illinois',
-            'localname': null,
-            'placeType': 'Work',
-            'description': `Attended a professional conference in this major midwestern city. Notable for its distinctive architecture and diverse culinary scene. Also, when there, try the Vienna hotdog with everything on it. Very delicious at Portillo's!`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-87.629798, 41.878114,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Colmar, France',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `A picturesque town in the Alsace region of France, known for its well-preserved medieval and early Renaissance architecture. Visited with my schools marching band.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [7.3530502, 48.0783803,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
             'place': 'Cologne, Germany',
+            'sortBy': 'Germany, Cologne',
             'localname': 'Köln',
             'placeType': 'Travel',
             'description': `The city's medieval Catholic cathedral is the third-tallest church and tallest cathedral in the world, serving as a recognized landmark and pilgrimage destination. The cityscape features twelve Romanesque churches, and the city is famous for Eau de Cologne, produced here since 1709.`
@@ -460,72 +420,8 @@ const geoJson: FeatureCollection<Point> = {
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Daytona Beach, Florida',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `Visited this Atlantic coast city known for its motor sports and beach activities with Ute and Michael.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-81.022833, 29.210815,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Denver, Colorado',
-            'localname': null,
-            'placeType': 'Work',
-            'description': `Attended a team retreat in Colorado's capital city. Travel was affected by a presidential visit during departure.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-104.990251, 39.739236,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Des Moines, Iowa',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `Visited Iowa's capital city during a cross-country journey.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-93.6058276, 41.5912062,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Dubrovnik, Croatia',
-            'localname': null,
-            'placeType': 'Future',
-            'description': `🤞 Future Location. Known as the "Pearl of the Adriatic," I'm eager to walk along its ancient city walls and explore the well-preserved medieval Old Town.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [18.0944, 42.6488]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Dublin, Ireland',
-            'localname': 'Baile Átha Cliath',
-            'placeType': 'Future',
-            'description': `🤞 Future Location. I'd love to visit the "Fair City" to experience its rich literary history, vibrant music scene, and perhaps a pint at the Guinness Storehouse.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-6.2603, 53.3498,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
             'place': 'Duisburg, Germany',
+            'sortBy': 'Germany, Duisburg',
             'localname': null,
             'placeType': 'Travel',
             'description': `An industrial city in the Ruhr area of Germany, visited during personal travels.`
@@ -539,6 +435,7 @@ const geoJson: FeatureCollection<Point> = {
         'type': 'Feature',
         'properties': {
             'place': 'Düsseldorf, Germany',
+            'sortBy': 'Germany, Düsseldorf',
             'localname': null,
             'placeType': 'Travel',
             'description': `Major city on the Rhine River, visited during family member's business travels.`
@@ -551,33 +448,8 @@ const geoJson: FeatureCollection<Point> = {
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Edinburgh, Scotland',
-            'localname': null,
-            'placeType': 'Future',
-            'description': `🤞 Future Location. Scotland's capital city, renowned for its historic and cultural attractions.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-3.2012045, 55.948451,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Uffizi Galleries, Florence, Italy',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `Visited one of Italy's most famous art museums, home to Renaissance masterpieces including Botticelli's Birth of Venus.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [11.25528, 43.76833]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
             'place': 'Frankenthal, Germany',
+            'sortBy': 'Germany, Frankenthal',
             'localname': null,
             'placeType': 'Travel',
             'description': `A town in the Rhineland-Palatinate region where friends previously resided.`
@@ -591,6 +463,7 @@ const geoJson: FeatureCollection<Point> = {
         'type': 'Feature',
         'properties': {
             'place': 'Frankfurt, Germany',
+            'sortBy': 'Germany, Frankfurt',
             'localname': null,
             'placeType': 'Travel',
             'description': `Major financial center of Germany, visited for various purposes including the US Embassy, zoo, and botanical gardens.`
@@ -604,6 +477,7 @@ const geoJson: FeatureCollection<Point> = {
         'type': 'Feature',
         'properties': {
             'place': 'Freising, Germany',
+            'sortBy': 'Germany, Freising',
             'localname': null,
             'placeType': 'Travel',
             'description': `A historic Bavarian town near Munich where I stayed with a friend when visiting Munich after university.`
@@ -616,33 +490,8 @@ const geoJson: FeatureCollection<Point> = {
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Gaborone, Botswana',
-            'localname': null,
-            'placeType': 'Future',
-            'description': `🤞 Future Location. The capital and largest city of Botswana.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [25.92314, -24.6282,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Glasgow, Scotland',
-            'localname': 'Glesca',
-            'placeType': 'Future',
-            'description': `🤞 Future Location. Scotland's largest city, known for its Victorian architecture and vibrant cultural scene.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-4.2518, 55.86423,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
             'place': 'Glashütte, Germany',
+            'sortBy': 'Germany, Glashütte',
             'localname': null,
             'placeType': 'Future',
             'description': `🤞 Future Location. The historic center of German watchmaking, home to prestigious manufacturer A. Lange & Söhne.`
@@ -655,20 +504,8 @@ const geoJson: FeatureCollection<Point> = {
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Hanoi, Vietnam',
-            'localname': 'Hà Nội',
-            'placeType': 'Future',
-            'description': `🤞 Future Location. Vietnam's capital city, known for its centuries-old architecture and rich cultural heritage.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [105.83415, 21.02776,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
             'place': 'Hassloch, Germany',
+            'sortBy': 'Germany, Hassloch',
             'localname': 'Haßloch',
             'placeType': 'Home',
             'description': `Former residence in the Rhineland-Palatinate region. Once recognized as Germany's smallest city, this was the family's home from 1974.`
@@ -682,6 +519,7 @@ const geoJson: FeatureCollection<Point> = {
         'type': 'Feature',
         'properties': {
             'place': 'Heidelberg, Germany',
+            'sortBy': 'Germany, Heidelberg',
             'localname': null,
             'placeType': 'Travel',
             'description': `A popular tourist destination renowned for its romantic cityscape, including Heidelberg Castle, the Philosophers' Walk, and the Baroque old town.`
@@ -694,33 +532,8 @@ const geoJson: FeatureCollection<Point> = {
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Heillecourt, France',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `Partner city of Neuhofen, visited as part of cultural exchange initiatives with Ute and Michael.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [6.0580735, 48.657881,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Helsinki, Finland',
-            'localname': null,
-            'placeType': 'Future',
-            'description': `🤞 Future Location. Finland's capital, notable for its distinctive architecture and temperate climate, with summer temperatures rarely exceeding the low 20s Celsius.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [24.93837, 60.16985,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
             'place': 'Herren Chiemsee, Germany',
+            'sortBy': 'Germany, Herren Chiemsee',
             'localname': null,
             'placeType': 'Travel',
             'description': `Visited the palace of Ludwig II, designed as a replica of the Palace of Versailles.`
@@ -733,33 +546,8 @@ const geoJson: FeatureCollection<Point> = {
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Ho Chi Minh City/Saigon, Vietnam',
-            'localname': 'Thành phố Hồ Chí Minh/Sài Gòn',
-            'placeType': 'Future',
-            'description': `🤞 Future Location. Vietnam's largest city, particularly interested in exploring the vibrant Bùi Viện street area.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [106.62966, 10.82309,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Houston, Texas',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `Visited Texas's largest city during family travels.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-95.369803, 29.760427,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
             'place': 'Ingolstadt, Germany',
+            'sortBy': 'Germany, Ingolstadt',
             'localname': null,
             'placeType': 'Travel',
             'description': `Visited archaeological sites as part of university studies in archaeology.`
@@ -772,163 +560,8 @@ const geoJson: FeatureCollection<Point> = {
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Istanbul, Turkey',
-            'localname': null,
-            'placeType': 'Future',
-            'description': `🤞 Future Location. A transcontinental city straddling Europe and Asia, known for its rich history and cultural heritage.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [28.97835, 41.00823,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Jaipur, India',
-            'localname': 'जयपुर',
-            'placeType': 'Future',
-            'description': `🤞 Future Location. The capital of Rajasthan, known as the "Pink City" for its distinctive architecture.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [75.7205179, 26.8853466,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Jupiter, Florida',
-            'localname': null,
-            'placeType': 'Work',
-            'description': `Location of a departmental team retreat. We spent time at the Blowing Rocks Preserve, which is a stunning natural site on the Atlantic coast.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-80.094209, 26.934225,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Key West, Florida',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `Visited the southernmost city in the continental United States.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-81.779987, 24.555059,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Karachi, Pakistan',
-            'localname': 'کراچی',
-            'placeType': 'Future',
-            'description': `🤞 Future Location. I'm curious to visit Pakistan's largest city and financial hub, known for its diverse culture and historic landmarks like the Mazar-e-Quaid.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [67.0011, 24.8607]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Kyoto, Japan',
-            'localname': '京都市',
-            'placeType': 'Future',
-            'description': `🤞 Future Location. I am very interested in exploring Kyoto, which served as Japan's capital for over a millennium. It is renowned for its classical Buddhist temples, stunning gardens, imperial palaces, and traditional wooden houses.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [135.7681, 35.0116]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Lake Lucerne, Switzerland',
-            'localname': 'Vierwaldstättersee',
-            'placeType': 'Travel',
-            'description': `Surrounded by popular excursion mountains, Lake Lucerne offers Switzerland's greatest scenic variety. The landscape is reminiscent of fjords while maintaining a mild lake climate.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [8.4518942, 46.9854077,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Gera Lario, Lake Como, Italy',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `Lake Como, of glacial origin in Lombardy, Italy, is the third-largest Italian lake. Known for its distinctive 'Y' shape and as a popular retreat featuring numerous villas and palaces along its shores. Vacation destination in 2024.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [9.367, 46.167]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Las Vegas, Nevada',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `Visited Nevada's entertainment capital known for its casinos and resorts.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-115.13983, 36.169941,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Leeds, England',
-            'localname': null,
-            'placeType': 'Future',
-            'description': `🤞 Future Location. Planned trip to Leeds in West Yorkshire, United Kingdom, a vibrant cultural and historic city known for its Victorian arcades, Royal Armouries Museum, and proximity to the Yorkshire Dales.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-1.5486, 53.8013],
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Liege, Belgium',
-            'localname': 'Lüttich/Liège',
-            'placeType': 'Work',
-            'description': `Business travel destination for Agusta Aerospace partnership meetings with TeamCo at the local airport.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [5.579666, 50.632557,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Lima, Peru',
-            'localname': null,
-            'placeType': 'Future',
-            'description': `🤞 Future Location. Lima's Historic Center is a UNESCO World Heritage Site. Founded in the 1500s, the city retains significant historical value despite the destruction of many original structures.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-77.1278636, -12.0262676,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
             'place': 'Limburgerhof, Germany',
+            'sortBy': 'Germany, Limburgerhof',
             'localname': null,
             'placeType': 'Travel',
             'description': `A town in the Rhineland-Palatinate region. Former workplace location during post-college job search period.`
@@ -941,85 +574,8 @@ const geoJson: FeatureCollection<Point> = {
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Lisbon, Portugal',
-            'localname': 'Lisboa',
-            'placeType': 'Future',
-            'description': `🤞 Future Location. Portugal's capital city, renowned for its historic architecture, scenic views, and culinary traditions.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-9.13933, 38.72225,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Little Rock, AR, USA',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `Visited the William J. Clinton Presidential Library and Museum, featuring impressive architecture and informative exhibits. Explored the charming downtown area.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-92.289595, 34.746481,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Livorno, Italy',
-            'localname': null,
-            'placeType': 'Work',
-            'description': `Business destination during employment at Raytheon for inventory verification of high-value assets.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [10.2552443, 43.539653,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Lloret de Mar, Spain',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `Coastal resort town on the Costa Brava visited during an educational spring break trip.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [2.839819, 41.700599,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'London, England',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `Visited the United Kingdom's capital city during a friend's educational residency.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-0.127758, 51.507351,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Long Beach, California',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `A coastal getaway in Southern California, often visited to catch up with family and enjoy the ocean breeze.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-118.193739, 33.77005,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
             'place': 'Ludwigshafen am Rhein, Germany',
+            'sortBy': 'Germany, Ludwigshafen am Rhein',
             'localname': null,
             'placeType': 'Birth',
             'description': `An industrial city primarily known as the headquarters of BASF, the world's largest chemical producer. Among its cultural facilities is the Staatsphilharmonie Rheinland-Pfalz. It was the birthplace and final residence of former German Chancellor Helmut Kohl. My birthplace.`
@@ -1032,20 +588,22 @@ const geoJson: FeatureCollection<Point> = {
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Luxembourg',
+            'place': 'Gartenstadt, Ludwigshafen am Rhein, Germany',
+            'sortBy': 'Germany, Ludwigshafen am Rhein, Gartenstadt',
             'localname': null,
-            'placeType': 'Future',
-            'description': `🤞 Future Location. One of Europe's smallest sovereign nations and a major financial center.`
+            'placeType': 'Home',
+            'description': `This will go down in history as the birthplace of the author of this map. A residential area in Ludwigshafen am Rhein, Germany, known for its garden city layout and green spaces.`
         },
         'geometry': {
             'type': 'Point',
-            'coordinates': [6.0641124, 49.6076384,]
+            'coordinates': [8.4022006, 49.4706328,],
         }
     },
     {
         'type': 'Feature',
         'properties': {
             'place': 'Mainz, Germany',
+            'sortBy': 'Germany, Mainz',
             'localname': null,
             'placeType': 'Travel',
             'description': `Capital of Rhineland-Palatinate, visited during family member's business layovers.`
@@ -1059,6 +617,7 @@ const geoJson: FeatureCollection<Point> = {
         'type': 'Feature',
         'properties': {
             'place': 'Mannheim, Germany',
+            'sortBy': 'Germany, Mannheim',
             'localname': null,
             'placeType': 'Home',
             'description': `Former residence and location of first independent apartment.`
@@ -1071,85 +630,8 @@ const geoJson: FeatureCollection<Point> = {
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Marrakesh, Morocco',
-            'localname': 'مراكش',
-            'placeType': 'Future',
-            'description': `🤞 Future Location. A major city in Morocco known for its historic medina and vibrant souks.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-7.98108, 31.62947,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Metz, France',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `Historic city in northeastern France visited as part of school band performances.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [6.175716, 49.119309,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Hilton Mexico City Reforma, Mexico City, Mexico',
-            'localname': 'Ciudad de México',
-            'placeType': 'Work',
-            'description': `Attended The Nature Conservancy's Science Conference in 2024.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-99.1465194, 19.4344500,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Miami, Florida',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `Major city in southeastern Florida, visited as a vacation destination.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-80.19179, 25.76168,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Monaco',
-            'localname': null,
-            'placeType': 'Future',
-            'description': `🤞 Future Location. Home to the Prince's Palace, built in 1191 as a Genoese fortress. Throughout its dramatic history, it has been bombarded and besieged by many foreign powers.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [7.422118, 43.736536,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Mount Kilimanjaro, Tanzania',
-            'localname': null,
-            'placeType': 'Future',
-            'description': `🤞 Future Location. Africa's highest peak and the world's tallest free-standing mountain.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [37.35562, -3.06742,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
             'place': 'Mummelsee, Germany',
+            'sortBy': 'Germany, Mummelsee',
             'localname': null,
             'placeType': 'Travel',
             'description': `A scenic lake in the Black Forest region, visited during family vacations.`
@@ -1163,6 +645,7 @@ const geoJson: FeatureCollection<Point> = {
         'type': 'Feature',
         'properties': {
             'place': 'Munich, Germany',
+            'sortBy': 'Germany, Munich',
             'localname': 'München',
             'placeType': 'Home',
             'description': `Bavaria's capital city, former residence during university studies. One of Germany's major cultural and economic centers.`
@@ -1176,6 +659,7 @@ const geoJson: FeatureCollection<Point> = {
         'type': 'Feature',
         'properties': {
             'place': 'Oktoberfest, Munich, Germany',
+            'sortBy': 'Germany, Munich, Oktoberfest',
             'localname': 'Theresienwiese',
             'placeType': 'Travel',
             'description': `Visited the famous Oktoberfest folk festival on the Theresienwiese in Munich multiple times.`
@@ -1189,6 +673,7 @@ const geoJson: FeatureCollection<Point> = {
         'type': 'Feature',
         'properties': {
             'place': 'Mutterstadt, Germany',
+            'sortBy': 'Germany, Mutterstadt',
             'localname': null,
             'placeType': 'Home',
             'description': `A quiet town in the Rhineland-Palatinate region that I called home for several years.`
@@ -1201,33 +686,8 @@ const geoJson: FeatureCollection<Point> = {
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Nakskov, Denmark',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `Danish town on the island of Lolland, visited during personal travels.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [11.143724, 54.833406,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Nancy, France',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `A riverfront city in northeastern France's Grand Est region, known for its late baroque and art nouveau landmarks from its time as capital of the Duchy of Lorraine. The focal point is the 18th-century Place Stanislas with gilded wrought-iron gates and rococo fountains. Visited with school band.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [6.184417, 48.692054,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
             'place': 'Neuhofen, Germany',
+            'sortBy': 'Germany, Neuhofen',
             'localname': null,
             'placeType': 'Home',
             'description': `One of the many charming communities in the Rhine valley where I lived.`
@@ -1240,137 +700,8 @@ const geoJson: FeatureCollection<Point> = {
     {
         'type': 'Feature',
         'properties': {
-            'place': 'New Delhi, India',
-            'localname': 'नई दिल्ली',
-            'placeType': 'Future',
-            'description': `🤞 Future Location. India's capital territory, containing the capital city New Delhi.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [77.1389452, 28.5274851,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'New York City, New York',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `Visited for Broadway and Off-Broadway theatrical performances, the Statue of Liberty, and social engagements.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-74.005973, 40.712775,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Newburgh, New York',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `Visited the Orange County Choppers showroom facility.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-74.0392206, 41.5032087,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Oklahoma City, Oklahoma',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `Visited colleagues from Raytheon Aerospace during US travels.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-97.516428, 35.46756,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Olive Branch, Mississippi',
-            'localname': null,
-            'placeType': 'Work',
-            'description': `Attended The Nature Conservancy's Science Conference in October 2011.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-89.829532, 34.96176,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Omaha, Nebraska',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `Visited family members during cross-country travels to Colorado.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-95.934503, 41.256537,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Orlando, Florida',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `Vacation destination featuring visits to Walt Disney World theme parks.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-81.379236, 28.538336,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Oslo, Norway',
-            'localname': null,
-            'placeType': 'Future',
-            'description': `🤞 Future Location. The capital and most populous city of Norway.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [10.75224, 59.91386,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Panama City, Panama',
-            'localname': null,
-            'placeType': 'Future',
-            'description': `🤞 Future Location. The capital and largest city of Panama, known for the Panama Canal.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-79.5932221, 9.0817275,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Paris, France',
-            'localname': null,
-            'placeType': 'Future',
-            'description': `🤞 Future Location. France's capital, renowned for its art, fashion, gastronomy, and culture.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [2.35222, 48.85661,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
             'place': 'Partnachklamm, Germany',
+            'sortBy': 'Germany, Partnachklamm',
             'localname': null,
             'placeType': 'Travel',
             'description': `The Partnach Gorge is a deep gorge carved by a mountain stream near Garmisch-Partenkirchen. Visited this natural attraction and nearby salt mines.`
@@ -1383,85 +714,8 @@ const geoJson: FeatureCollection<Point> = {
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Pesaro, Italy',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `Coastal city on the Adriatic Sea, visited during family vacations.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [12.915549, 43.912476,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Pisa, Italy',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `Visited the famous Leaning Tower during business travels in the region.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [10.401689, 43.722839,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Port Isaac, England',
-            'localname': null,
-            'placeType': 'Future',
-            'description': `🤞 Future Location. A picturesque fishing village on the north Cornwall coast, filming location for the television series "Doc Martin".`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-4.8305485, 50.593474,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Prague, Czechia',
-            'localname': 'Praha',
-            'placeType': 'Future',
-            'description': `🤞 Future Location. The capital city of the Czech Republic, known for its Old Town Square, colorful baroque buildings, and medieval Astronomical Clock.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [14.3255419, 50.0598058,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Reykjavík, Iceland',
-            'localname': null,
-            'placeType': 'Future',
-            'description': `🤞 Future Location. Iceland's coastal capital, known for its dramatic landscapes and geothermal features.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-21.8524424, 64.1334904,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Riccione, Italy',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `Popular resort town on the Adriatic coast, visited during multiple summer family vacations.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [12.650329, 43.992109,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
             'place': 'Rothenburg ob der Tauber, Germany',
+            'sortBy': 'Germany, Rothenburg ob der Tauber',
             'localname': null,
             'placeType': 'Travel',
             'description': `Rothenburg ob der Tauber is a German town in northern Bavaria known for its medieval architecture. The town walls include many preserved gate houses and towers, plus a covered walkway on top. St. Jakob's Church houses an intricate, late Gothic altarpiece. The medieval Town Hall has a tower with panoramic views.`
@@ -1474,150 +728,8 @@ const geoJson: FeatureCollection<Point> = {
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Rotterdam, Nederlanden',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `Major port city visited for business operations related to helicopter shipping logistics.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [4.477733, 51.92442,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Saint Louis, Missouri',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `Missouri's second-largest city, visited on multiple occasions.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-90.199404, 38.627003,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Saint-Avold, France',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `Home to Europe's largest US World War II military cemetery, the Lorraine American Cemetery and Memorial, containing the graves of 10,489 American soldiers who died during World War II.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [6.91642, 49.0962607,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Salinas, California',
-            'localname': null,
-            'placeType': 'Home',
-            'description': `City in California's Central Coast region, birthplace of family member.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-121.655501, 36.677737,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Salzburg, Austria',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `Historic Austrian city known for its baroque architecture and as the birthplace of Mozart. Visited for tourism and entertainment venues.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [13.05501, 47.80949,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'San Francisco, California',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `Major California city visited during US vacation travels.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-122.419416, 37.77493,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'San José, Costa Rica',
-            'localname': null,
-            'placeType': 'Future',
-            'description': `🤞 Future Location. The capital and largest city of Costa Rica.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-84.1483645, 9.9356284,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'San Juan, Puerto Rico',
-            'localname': null,
-            'placeType': 'Future',
-            'description': `🤞 Future Location. The capital and most populous city of Puerto Rico.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-66.1305125, 18.3893875,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'San Marino',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `A mountainous microstate surrounded by north-central Italy. Among the world's oldest republics, it retains much of its historic architecture. Visited during Italian vacations.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [12.457777, 43.94236,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Sanibel Island, FL, USA',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `Visited J.N. 'Ding' Darling National Wildlife Refuge on this barrier island known for its shell beaches.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-82.111512, 26.443397,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Santa Barbara/Goleta, CA, USA',
-            'localname': null,
-            'placeType': 'Home',
-            'description': `Former residential location in California's Central Coast region.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-119.69819, 34.420831,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
             'place': 'Seckenheim, Germany',
+            'sortBy': 'Germany, Seckenheim',
             'localname': null,
             'placeType': 'Work',
             'description': `District of Mannheim where offices were located during employment with Agusta Aerospace and Raytheon Aerospace.`
@@ -1630,20 +742,8 @@ const geoJson: FeatureCollection<Point> = {
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Seoul, South Korea',
-            'localname': '서울시',
-            'placeType': 'Future',
-            'description': `🤞 Future Location. The capital and largest metropolis of South Korea.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [126.97796, 37.56653,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
             'place': 'Siedelsbrunn, Germany',
+            'sortBy': 'Germany, Siedelsbrunn',
             'localname': null,
             'placeType': 'Travel',
             'description': `A destination for winter day trips during family excursions.`
@@ -1657,6 +757,7 @@ const geoJson: FeatureCollection<Point> = {
         'type': 'Feature',
         'properties': {
             'place': 'Speyer, Germany',
+            'sortBy': 'Germany, Speyer',
             'localname': null,
             'placeType': 'Travel',
             'description': `Founded by the Romans, it is one of Germany's oldest cities. Speyer Cathedral, a number of other churches, and the Altpörtel (old gate) dominate the Speyer landscape. In the cathedral, beneath the high altar, are the tombs of eight Holy Roman Emperors and German kings.`
@@ -1669,46 +770,8 @@ const geoJson: FeatureCollection<Point> = {
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Stockholm, Sweden',
-            'localname': null,
-            'placeType': 'Future',
-            'description': `🤞 Future Location. Sweden's capital, built on 14 islands connected by over 50 bridges.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [18.06858, 59.32932,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Strasbourg, France',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `Historic city featuring a remarkable cathedral. Capital of the Alsace region.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [7.752111, 48.573405,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
-            'place': 'Strasburg, Virginia',
-            'localname': null,
-            'placeType': 'Travel',
-            'description': `Small town in Virginia's Shenandoah Valley, visited during family travels.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-78.3543833, 38.9926675,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
             'place': 'Stuttgart, Germany',
+            'sortBy': 'Germany, Stuttgart',
             'localname': null,
             'placeType': 'Travel',
             'description': `Capital of Baden-Württemberg, visited a friend during university period.`
@@ -1721,20 +784,8 @@ const geoJson: FeatureCollection<Point> = {
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Tirana, Albania',
-            'localname': 'Tiranë',
-            'placeType': 'Future',
-            'description': `🤞 Future Location. Albania's vibrant capital, known for its colorful Ottoman and Soviet-era architecture, bustling Skanderbeg Square, and proximity to stunning mountain landscapes.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [19.8187, 41.3275],
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
             'place': 'Titisee, Germany',
+            'sortBy': 'Germany, Titisee',
             'localname': null,
             'placeType': 'Travel',
             'description': `Lake resort in the Black Forest region, visited during childhood family vacations.`
@@ -1747,20 +798,8 @@ const geoJson: FeatureCollection<Point> = {
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Tokyo, Japan',
-            'localname': '東京都',
-            'placeType': 'Future',
-            'description': `🤞 Future Location. Japan's capital and most populous metropolis.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [139.65031, 35.67619,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
             'place': 'Trier, Germany',
+            'sortBy': 'Germany, Trier',
             'localname': null,
             'placeType': 'Travel',
             'description': `Founded by the Celts in the late 4th century BC as Treuorum and conquered 300 years later by the Romans, who renamed it Augusta Treverorum ("The City of Augustus among the Treveri"), Trier is considered Germany's oldest city.`
@@ -1773,33 +812,302 @@ const geoJson: FeatureCollection<Point> = {
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Vaduz, Liechtenstein',
+            'place': 'Rhein-Neckar-Zentrum, Viernheim, Germany',
+            'sortBy': 'Germany, Viernheim, Rhein-Neckar-Zentrum',
             'localname': null,
-            'placeType': 'Future',
-            'description': `🤞 Future Location. The capital of Liechtenstein, located along the Rhine River.`
+            'placeType': 'Travel',
+            'description': `A large shopping mall in Viernheim (RNZ) near the A659/A6 interchange in the Rhine-Neckar region. Used to frequent this location for shopping and eating Currywurst.`
         },
         'geometry': {
             'type': 'Point',
-            'coordinates': [9.5086904, 47.1427529,]
+            'coordinates': [8.566194, 49.527167],
         }
     },
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Vancouver, Canada',
+            'place': 'Wald-Michelbach, Germany',
+            'sortBy': 'Germany, Wald-Michelbach',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Major Canadian west coast city visited during family travels.`
+            'description': `A destination for winter day trips during family excursions.`
         },
         'geometry': {
             'type': 'Point',
-            'coordinates': [-123.120738, 49.282729,]
+            'coordinates': [8.8248267, 49.571291,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Worms, Germany',
+            'sortBy': 'Germany, Worms',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `A pre-Roman foundation and one of the oldest cities in northern Europe. Former capital of the Kingdom of the Burgundians in the early fifth century and setting for medieval legends including the Nibelungenlied. Home to a Roman Catholic bishopric since 614 and an important palatinate of Charlemagne. Worms Cathedral exemplifies Romanesque architecture.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [8.350718, 49.634137,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Accra, Ghana',
+            'sortBy': 'Ghana, Accra',
+            'localname': null,
+            'placeType': 'Future',
+            'description': `🤞 Future Location. I have a longstanding interest in visiting Ghana, inspired by conversations with a former neighbor from Neuhofen who was originally from this country.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-0.18696, 5.60371,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Athens, Greece',
+            'sortBy': 'Greece, Athens',
+            'localname': 'Αθήνα',
+            'placeType': 'Future',
+            'description': `🤞 Future Location. The historic capital of Greece, home to numerous ancient monuments and archaeological sites.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [23.7383394, 37.9908372,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Antigua, Guatemala ',
+            'sortBy': 'Guatemala, Antigua',
+            'localname': null,
+            'placeType': 'Future',
+            'description': `🤞 Future Location. A small city surrounded by volcanoes in southern Guatemala, renowned for its preserved Spanish colonial architecture. Many buildings have been restored following the 1773 earthquake that ended Antigua's 200-year period as Guatemala's colonial capital.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-90.7338202, 14.5591442,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Reykjavík, Iceland',
+            'sortBy': 'Iceland, Reykjavík',
+            'localname': null,
+            'placeType': 'Future',
+            'description': `🤞 Future Location. Iceland's coastal capital, known for its dramatic landscapes and geothermal features.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-21.8524424, 64.1334904,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Agra, India',
+            'sortBy': 'India, Agra',
+            'localname': 'आगरा',
+            'placeType': 'Future',
+            'description': `🤞 Future Location. I am particularly interested in experiencing the Taj Mahal, one of the world's most iconic monuments, especially during moonlight viewing hours.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [78.042068, 27.173891,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Jaipur, India',
+            'sortBy': 'India, Jaipur',
+            'localname': 'जयपुर',
+            'placeType': 'Future',
+            'description': `🤞 Future Location. The capital of Rajasthan, known as the "Pink City" for its distinctive architecture.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [75.7205179, 26.8853466,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'New Delhi, India',
+            'sortBy': 'India, New Delhi',
+            'localname': 'नई दिल्ली',
+            'placeType': 'Future',
+            'description': `🤞 Future Location. India's capital territory, containing the capital city New Delhi.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [77.1389452, 28.5274851,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Dublin, Ireland',
+            'sortBy': 'Ireland, Dublin',
+            'localname': 'Baile Átha Cliath',
+            'placeType': 'Future',
+            'description': `🤞 Future Location. I'd love to visit the "Fair City" to experience its rich literary history, vibrant music scene, and perhaps a pint at the Guinness Storehouse.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-6.2603, 53.3498,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Bari, Italy',
+            'sortBy': 'Italy, Bari',
+            'localname': null,
+            'placeType': 'Future',
+            'description': `🤞 Future Location. One of the most significant cities in southern Italy, located on the Adriatic Sea coast.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [16.8120405, 41.1114853,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Como, Lombardy, Italy',
+            'sortBy': 'Italy, Como',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `A charming city at the southern tip of Lake Como in Lombardy, northern Italy. Known for its beautiful cathedral, historic old town, and as a gateway to the stunning Lake Como region. Visited in 2025.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [9.0832, 45.8081],
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Uffizi Galleries, Florence, Italy',
+            'sortBy': 'Italy, Florence, Uffizi Galleries',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `Visited one of Italy's most famous art museums, home to Renaissance masterpieces including Botticelli's Birth of Venus.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [11.25528, 43.76833]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Gera Lario, Lake Como, Italy',
+            'sortBy': 'Italy, Lake Como, Gera Lario',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `Lake Como, of glacial origin in Lombardy, Italy, is the third-largest Italian lake. Known for its distinctive 'Y' shape and as a popular retreat featuring numerous villas and palaces along its shores. Vacation destination in 2024.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [9.367, 46.167]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Livorno, Italy',
+            'sortBy': 'Italy, Livorno',
+            'localname': null,
+            'placeType': 'Work',
+            'description': `Business destination during employment at Raytheon for inventory verification of high-value assets.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [10.2552443, 43.539653,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Milan, Lombardy, Italy',
+            'sortBy': 'Italy, Milan',
+            'localname': 'Milano',
+            'placeType': 'Travel',
+            'description': `Italy's second-largest city and the capital of Lombardy, known for its historic center, Duomo di Milano, and role as a major cultural and business hub. Visited in 2025.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [9.1900, 45.4642],
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Morbegno, Lombardy, Italy',
+            'sortBy': 'Italy, Morbegno',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `A historic town in the Valtellina valley in Lombardy, northern Italy. Located at the foot of the Alps, known for its medieval architecture and as a gateway to the beautiful mountain valleys. Visited in 2025.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [9.5686, 46.1364],
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Pesaro, Italy',
+            'sortBy': 'Italy, Pesaro',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `Coastal city on the Adriatic Sea, visited during family vacations.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [12.915549, 43.912476,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Pisa, Italy',
+            'sortBy': 'Italy, Pisa',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `Visited the famous Leaning Tower during business travels in the region.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [10.401689, 43.722839,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Riccione, Italy',
+            'sortBy': 'Italy, Riccione',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `Popular resort town on the Adriatic coast, visited during multiple summer family vacations.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [12.650329, 43.992109,]
         }
     },
     {
         'type': 'Feature',
         'properties': {
             'place': 'Venice, Italy',
+            'sortBy': 'Italy, Venice',
             'localname': 'Venezia',
             'placeType': 'Travel',
             'description': `Built on a group of 118 small islands separated by canals and linked by over 400 bridges. Visited during business travels in the region.`
@@ -1812,20 +1120,8 @@ const geoJson: FeatureCollection<Point> = {
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Ventura, California',
-            'localname': null,
-            'placeType': 'Home',
-            'description': `Former residential location in coastal Southern California.`
-        },
-        'geometry': {
-            'type': 'Point',
-            'coordinates': [-119.29452, 34.280492,]
-        }
-    },
-    {
-        'type': 'Feature',
-        'properties': {
             'place': 'Verona, Italy',
+            'sortBy': 'Italy, Verona',
             'localname': null,
             'placeType': 'Travel',
             'description': `Historic Italian city visited during business travels in the region.`
@@ -1839,6 +1135,7 @@ const geoJson: FeatureCollection<Point> = {
         'type': 'Feature',
         'properties': {
             'place': 'Vicenza, Italy',
+            'sortBy': 'Italy, Vicenza',
             'localname': null,
             'placeType': 'Work',
             'description': `Business destination for Raytheon Aerospace office visits.`
@@ -1852,6 +1149,7 @@ const geoJson: FeatureCollection<Point> = {
         'type': 'Feature',
         'properties': {
             'place': 'Piazza della Biade, Vicenza, Italy',
+            'sortBy': 'Italy, Vicenza, Piazza della Biade',
             'localname': null,
             'placeType': 'Travel',
             'description': `Historic square in downtown Vicenza explored during travels.`
@@ -1865,6 +1163,7 @@ const geoJson: FeatureCollection<Point> = {
         'type': 'Feature',
         'properties': {
             'place': 'Santuario della Madonna di Monte Berico, Vicenza, Italy',
+            'sortBy': 'Italy, Vicenza, Santuario della Madonna di Monte Berico',
             'localname': null,
             'placeType': 'Travel',
             'description': `Visited this important Catholic pilgrimage site overlooking Vicenza.`
@@ -1877,85 +1176,470 @@ const geoJson: FeatureCollection<Point> = {
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Virginia Beach, Virginia',
-            'localname': null,
-            'placeType': 'Home',
-            'description': `Former residence on Virginia's Atlantic coast, relocated here through work transfer.`
+            'place': 'Kyoto, Japan',
+            'sortBy': 'Japan, Kyoto',
+            'localname': '京都市',
+            'placeType': 'Future',
+            'description': `🤞 Future Location. I am very interested in exploring Kyoto, which served as Japan's capital for over a millennium. It is renowned for its classical Buddhist temples, stunning gardens, imperial palaces, and traditional wooden houses.`
         },
         'geometry': {
             'type': 'Point',
-            'coordinates': [-75.977985, 36.852926,]
+            'coordinates': [135.7681, 35.0116]
         }
     },
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Wald-Michelbach, Germany',
+            'place': 'Tokyo, Japan',
+            'sortBy': 'Japan, Tokyo',
+            'localname': '東京都',
+            'placeType': 'Future',
+            'description': `🤞 Future Location. Japan's capital and most populous metropolis.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [139.65031, 35.67619,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Vaduz, Liechtenstein',
+            'sortBy': 'Liechtenstein, Vaduz',
+            'localname': null,
+            'placeType': 'Future',
+            'description': `🤞 Future Location. The capital of Liechtenstein, located along the Rhine River.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [9.5086904, 47.1427529,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Luxembourg',
+            'sortBy': 'Luxembourg, Luxembourg',
+            'localname': null,
+            'placeType': 'Future',
+            'description': `🤞 Future Location. One of Europe's smallest sovereign nations and a major financial center.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [6.0641124, 49.6076384,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Hilton Mexico City Reforma, Mexico City, Mexico',
+            'sortBy': 'Mexico, Mexico City, Hilton Mexico City Reforma',
+            'localname': 'Ciudad de México',
+            'placeType': 'Work',
+            'description': `Attended The Nature Conservancy's Science Conference in 2024.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-99.1465194, 19.4344500,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Monaco',
+            'sortBy': 'Monaco, Monaco',
+            'localname': null,
+            'placeType': 'Future',
+            'description': `🤞 Future Location. Home to the Prince's Palace, built in 1191 as a Genoese fortress. Throughout its dramatic history, it has been bombarded and besieged by many foreign powers.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [7.422118, 43.736536,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Marrakesh, Morocco',
+            'sortBy': 'Morocco, Marrakesh',
+            'localname': 'مراكش',
+            'placeType': 'Future',
+            'description': `🤞 Future Location. A major city in Morocco known for its historic medina and vibrant souks.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-7.98108, 31.62947,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Amsterdam, Netherlands',
+            'sortBy': 'Netherlands, Amsterdam',
             'localname': null,
             'placeType': 'Travel',
-            'description': `A destination for winter day trips during family excursions.`
+            'description': `Visited multiple times as part of school band performances at the Bloemencorso Bollenstreek, one of the world's largest flower parades. This annual event occurs in late April, with a route from Noordwijk to Haarlem.`
         },
         'geometry': {
             'type': 'Point',
-            'coordinates': [8.8248267, 49.571291,]
+            'coordinates': [4.895168, 52.370216,]
         }
     },
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Washington, DC',
+            'place': 'Rotterdam, Nederlanden',
+            'sortBy': 'Netherlands, Rotterdam',
             'localname': null,
             'placeType': 'Travel',
-            'description': `The heart of U.S. history and politics. I've visited frequently to explore the Smithsonian museums, the iconic monuments on the National Mall, and the vibrant neighborhoods of Capitol Hill and Georgetown.`
+            'description': `Major port city visited for business operations related to helicopter shipping logistics.`
         },
         'geometry': {
             'type': 'Point',
-            'coordinates': [-77.036871, 38.907192,]
+            'coordinates': [4.477733, 51.92442,]
         }
     },
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Wichita, Kansas',
+            'place': 'Oslo, Norway',
+            'sortBy': 'Norway, Oslo',
             'localname': null,
-            'placeType': 'Home',
-            'description': `Former residence in Kansas, initial US relocation through Raytheon Aerospace.`
+            'placeType': 'Future',
+            'description': `🤞 Future Location. The capital and most populous city of Norway.`
         },
         'geometry': {
             'type': 'Point',
-            'coordinates': [-97.330053, 37.687176,]
+            'coordinates': [10.75224, 59.91386,]
         }
     },
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Wissembourg, France',
-            'localname': 'Weißenburg',
-            'placeType': 'Travel',
-            'description': `Picturesque town in Alsace near the German border.`
+            'place': 'Karachi, Pakistan',
+            'sortBy': 'Pakistan, Karachi',
+            'localname': 'کراچی',
+            'placeType': 'Future',
+            'description': `🤞 Future Location. I'm curious to visit Pakistan's largest city and financial hub, known for its diverse culture and historic landmarks like the Mazar-e-Quaid.`
         },
         'geometry': {
             'type': 'Point',
-            'coordinates': [7.94454, 49.036858,]
+            'coordinates': [67.0011, 24.8607]
         }
     },
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Worms, Germany',
+            'place': 'Lahore, Pakistan',
+            'sortBy': 'Pakistan, Lahore',
+            'localname': 'لاہور',
+            'placeType': 'Future',
+            'description': `🤞 Future Location. Lahore is Pakistan's cultural capital, renowned for the Badshahi Mosque, Lahore Fort, and vibrant food scene along the famous Food Street.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [74.3587, 31.5204],
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Panama City, Panama',
+            'sortBy': 'Panama, Panama City',
+            'localname': null,
+            'placeType': 'Future',
+            'description': `🤞 Future Location. The capital and largest city of Panama, known for the Panama Canal.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-79.5932221, 9.0817275,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Lima, Peru',
+            'sortBy': 'Peru, Lima',
+            'localname': null,
+            'placeType': 'Future',
+            'description': `🤞 Future Location. Lima's Historic Center is a UNESCO World Heritage Site. Founded in the 1500s, the city retains significant historical value despite the destruction of many original structures.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-77.1278636, -12.0262676,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Lisbon, Portugal',
+            'sortBy': 'Portugal, Lisbon',
+            'localname': 'Lisboa',
+            'placeType': 'Future',
+            'description': `🤞 Future Location. Portugal's capital city, renowned for its historic architecture, scenic views, and culinary traditions.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-9.13933, 38.72225,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'San Juan, Puerto Rico',
+            'sortBy': 'Puerto Rico, San Juan',
+            'localname': null,
+            'placeType': 'Future',
+            'description': `🤞 Future Location. The capital and most populous city of Puerto Rico.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-66.1305125, 18.3893875,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'San Marino',
+            'sortBy': 'San Marino, San Marino',
             'localname': null,
             'placeType': 'Travel',
-            'description': `A pre-Roman foundation and one of the oldest cities in northern Europe. Former capital of the Kingdom of the Burgundians in the early fifth century and setting for medieval legends including the Nibelungenlied. Home to a Roman Catholic bishopric since 614 and an important palatinate of Charlemagne. Worms Cathedral exemplifies Romanesque architecture.`
+            'description': `A mountainous microstate surrounded by north-central Italy. Among the world's oldest republics, it retains much of its historic architecture. Visited during Italian vacations.`
         },
         'geometry': {
             'type': 'Point',
-            'coordinates': [8.350718, 49.634137,]
+            'coordinates': [12.457777, 43.94236,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'al-Kobar, Saudi Arabia',
+            'sortBy': 'Saudi Arabia, al-Kobar',
+            'localname': 'الخبر المملكة العربية السعودية',
+            'placeType': 'Work',
+            'description': `During the First Gulf War, I was stationed here while employed by Agusta Aerospace, managing financial operations for personnel supporting aircraft maintenance operations.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [50.197138, 26.217191,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Seoul, South Korea',
+            'sortBy': 'South Korea, Seoul',
+            'localname': '서울시',
+            'placeType': 'Future',
+            'description': `🤞 Future Location. The capital and largest metropolis of South Korea.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [126.97796, 37.56653,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Lloret de Mar, Spain',
+            'sortBy': 'Spain, Lloret de Mar',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `Coastal resort town on the Costa Brava visited during an educational spring break trip.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [2.839819, 41.700599,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Stockholm, Sweden',
+            'sortBy': 'Sweden, Stockholm',
+            'localname': null,
+            'placeType': 'Future',
+            'description': `🤞 Future Location. Sweden's capital, built on 14 islands connected by over 50 bridges.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [18.06858, 59.32932,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Lake Lucerne, Switzerland',
+            'sortBy': 'Switzerland, Lake Lucerne',
+            'localname': 'Vierwaldstättersee',
+            'placeType': 'Travel',
+            'description': `Surrounded by popular excursion mountains, Lake Lucerne offers Switzerland's greatest scenic variety. The landscape is reminiscent of fjords while maintaining a mild lake climate.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [8.4518942, 46.9854077,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Mount Kilimanjaro, Tanzania',
+            'sortBy': 'Tanzania, Mount Kilimanjaro',
+            'localname': null,
+            'placeType': 'Future',
+            'description': `🤞 Future Location. Africa's highest peak and the world's tallest free-standing mountain.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [37.35562, -3.06742,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Bangkok, Thailand',
+            'sortBy': 'Thailand, Bangkok',
+            'localname': 'กรุงเทพมหานคร',
+            'placeType': 'Future',
+            'description': `🤞 Future Location. Interested in exploring Thailand's vibrant capital city as an introduction to the country.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [100.50176, 13.75633,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Istanbul, Turkey',
+            'sortBy': 'Turkey, Istanbul',
+            'localname': null,
+            'placeType': 'Future',
+            'description': `🤞 Future Location. A transcontinental city straddling Europe and Asia, known for its rich history and cultural heritage.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [28.97835, 41.00823,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Bath, England',
+            'sortBy': 'United Kingdom, Bath',
+            'localname': null,
+            'placeType': 'Future',
+            'description': `🤞 Future Location. A historic spa city in Somerset, England, known for its Roman-built baths and Georgian architecture.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-2.35968, 51.3781,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Belfast, Northern Ireland',
+            'sortBy': 'United Kingdom, Belfast',
+            'localname': 'Béal Feirste',
+            'placeType': 'Future',
+            'description': `🤞 Future Location. The capital and largest city of Northern Ireland.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-5.93012, 54.59728,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Cardiff, Wales',
+            'sortBy': 'United Kingdom, Cardiff',
+            'localname': 'Caerdydd',
+            'placeType': 'Future',
+            'description': `🤞 Future Location. The capital city of Wales, planned as part of a comprehensive tour of the United Kingdom and Ireland.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-3.16809, 51.4837,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Edinburgh, Scotland',
+            'sortBy': 'United Kingdom, Edinburgh',
+            'localname': null,
+            'placeType': 'Future',
+            'description': `🤞 Future Location. Scotland's capital city, renowned for its historic and cultural attractions.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-3.2012045, 55.948451,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Glasgow, Scotland',
+            'sortBy': 'United Kingdom, Glasgow',
+            'localname': 'Glesca',
+            'placeType': 'Future',
+            'description': `🤞 Future Location. Scotland's largest city, known for its Victorian architecture and vibrant cultural scene.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-4.2518, 55.86423,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Leeds, England',
+            'sortBy': 'United Kingdom, Leeds',
+            'localname': null,
+            'placeType': 'Future',
+            'description': `🤞 Future Location. Planned trip to Leeds in West Yorkshire, United Kingdom, a vibrant cultural and historic city known for its Victorian arcades, Royal Armouries Museum, and proximity to the Yorkshire Dales.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-1.5486, 53.8013],
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'London, England',
+            'sortBy': 'United Kingdom, London',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `Visited the United Kingdom's capital city during a friend's educational residency.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-0.127758, 51.507351,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Port Isaac, England',
+            'sortBy': 'United Kingdom, Port Isaac',
+            'localname': null,
+            'placeType': 'Future',
+            'description': `🤞 Future Location. A picturesque fishing village on the north Cornwall coast, filming location for the television series "Doc Martin".`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-4.8305485, 50.593474,]
         }
     },
     {
         'type': 'Feature',
         'properties': {
             'place': 'York, England',
+            'sortBy': 'United Kingdom, York',
             'localname': null,
             'placeType': 'Future',
             'description': `🤞 Future Location. Planned trip to York in North Yorkshire, United Kingdom, a historic walled city renowned for York Minster, the medieval Shambles, and its Roman and Viking heritage.`
@@ -1968,92 +1652,575 @@ const geoJson: FeatureCollection<Point> = {
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Gartenstadt, Ludwigshafen am Rhein, Germany',
+            'place': 'Little Rock, AR, USA',
+            'sortBy': 'United States, Arkansas, Little Rock',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `Visited the William J. Clinton Presidential Library and Museum, featuring impressive architecture and informative exhibits. Explored the charming downtown area.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-92.289595, 34.746481,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Bakersfield, California',
+            'sortBy': 'United States, California, Bakersfield',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `Visited family members residing in this Central Valley community.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-119.018712, 35.373292,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Carpinteria, California',
+            'sortBy': 'United States, California, Carpinteria',
             'localname': null,
             'placeType': 'Home',
-            'description': `This will go down in history as the birthplace of the author of this map. A residential area in Ludwigshafen am Rhein, Germany, known for its garden city layout and green spaces.`
+            'description': `Residential location in coastal Southern California.`
         },
         'geometry': {
             'type': 'Point',
-            'coordinates': [8.4022006, 49.4706328,],
+            'coordinates': [-119.5132741, 34.3899915,]
         }
     },
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Como, Lombardy, Italy',
+            'place': 'Long Beach, California',
+            'sortBy': 'United States, California, Long Beach',
             'localname': null,
             'placeType': 'Travel',
-            'description': `A charming city at the southern tip of Lake Como in Lombardy, northern Italy. Known for its beautiful cathedral, historic old town, and as a gateway to the stunning Lake Como region. Visited in 2025.`
+            'description': `A coastal getaway in Southern California, often visited to catch up with family and enjoy the ocean breeze.`
         },
         'geometry': {
             'type': 'Point',
-            'coordinates': [9.0832, 45.8081],
+            'coordinates': [-118.193739, 33.77005,]
         }
     },
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Morbegno, Lombardy, Italy',
+            'place': 'Salinas, California',
+            'sortBy': 'United States, California, Salinas',
+            'localname': null,
+            'placeType': 'Home',
+            'description': `City in California's Central Coast region, birthplace of family member.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-121.655501, 36.677737,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'San Francisco, California',
+            'sortBy': 'United States, California, San Francisco',
             'localname': null,
             'placeType': 'Travel',
-            'description': `A historic town in the Valtellina valley in Lombardy, northern Italy. Located at the foot of the Alps, known for its medieval architecture and as a gateway to the beautiful mountain valleys. Visited in 2025.`
+            'description': `Major California city visited during US vacation travels.`
         },
         'geometry': {
             'type': 'Point',
-            'coordinates': [9.5686, 46.1364],
+            'coordinates': [-122.419416, 37.77493,]
         }
     },
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Milan, Lombardy, Italy',
-            'localname': 'Milano',
-            'placeType': 'Travel',
-            'description': `Italy's second-largest city and the capital of Lombardy, known for its historic center, Duomo di Milano, and role as a major cultural and business hub. Visited in 2025.`
+            'place': 'Santa Barbara/Goleta, CA, USA',
+            'sortBy': 'United States, California, Santa Barbara/Goleta',
+            'localname': null,
+            'placeType': 'Home',
+            'description': `Former residential location in California's Central Coast region.`
         },
         'geometry': {
             'type': 'Point',
-            'coordinates': [9.1900, 45.4642],
+            'coordinates': [-119.69819, 34.420831,]
         }
     },
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Dürkheimer Fass, Bad Dürkheim, Germany',
-            'localname': 'Dürkheimer Riesenfass',
-            'placeType': 'Travel',
-            'description': `A giant wine barrel landmark and restaurant (Riesenfass) on the Brühlwiesen in Bad Dürkheim along the German Wine Route. Visited area many times during regional travels.`
+            'place': 'Ventura, California',
+            'sortBy': 'United States, California, Ventura',
+            'localname': null,
+            'placeType': 'Home',
+            'description': `Former residential location in coastal Southern California.`
         },
         'geometry': {
             'type': 'Point',
-            'coordinates': [8.169167, 49.464889],
+            'coordinates': [-119.29452, 34.280492,]
         }
     },
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Rhein-Neckar-Zentrum, Viernheim, Germany',
+            'place': 'Boulder, Colorado',
+            'sortBy': 'United States, Colorado, Boulder',
+            'localname': null,
+            'placeType': 'Work',
+            'description': `Attended a professional team conference here. I have a vivid memory of a major snowstorm where my friend and former boss, Paul, picked us up in his car to get us safely to the conference center. It turned a work trip into quite an adventure!`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-105.270546, 40.014986,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Denver, Colorado',
+            'sortBy': 'United States, Colorado, Denver',
+            'localname': null,
+            'placeType': 'Work',
+            'description': `Attended a team retreat in Colorado's capital city. Travel was affected by a presidential visit during departure.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-104.990251, 39.739236,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Washington, DC',
+            'sortBy': 'United States, District of Columbia, Washington',
             'localname': null,
             'placeType': 'Travel',
-            'description': `A large shopping mall in Viernheim (RNZ) near the A659/A6 interchange in the Rhine-Neckar region. Used to frequent this location for shopping and eating Currywurst.`
+            'description': `The heart of U.S. history and politics. I've visited frequently to explore the Smithsonian museums, the iconic monuments on the National Mall, and the vibrant neighborhoods of Capitol Hill and Georgetown.`
         },
         'geometry': {
             'type': 'Point',
-            'coordinates': [8.566194, 49.527167],
+            'coordinates': [-77.036871, 38.907192,]
         }
     },
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Lahore, Pakistan',
-            'localname': 'لاہور',
+            'place': 'Cape Coral, Florida',
+            'sortBy': 'United States, Florida, Cape Coral',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `A vacation destination on Florida's Gulf Coast I visited with Ute and Michael.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-81.949533, 26.562854,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Daytona Beach, Florida',
+            'sortBy': 'United States, Florida, Daytona Beach',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `Visited this Atlantic coast city known for its motor sports and beach activities with Ute and Michael.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-81.022833, 29.210815,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Jupiter, Florida',
+            'sortBy': 'United States, Florida, Jupiter',
+            'localname': null,
+            'placeType': 'Work',
+            'description': `Location of a departmental team retreat. We spent time at the Blowing Rocks Preserve, which is a stunning natural site on the Atlantic coast.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-80.094209, 26.934225,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Key West, Florida',
+            'sortBy': 'United States, Florida, Key West',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `Visited the southernmost city in the continental United States.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-81.779987, 24.555059,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Miami, Florida',
+            'sortBy': 'United States, Florida, Miami',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `Major city in southeastern Florida, visited as a vacation destination.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-80.19179, 25.76168,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Orlando, Florida',
+            'sortBy': 'United States, Florida, Orlando',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `Vacation destination featuring visits to Walt Disney World theme parks.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-81.379236, 28.538336,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Sanibel Island, FL, USA',
+            'sortBy': 'United States, Florida, Sanibel Island',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `Visited J.N. 'Ding' Darling National Wildlife Refuge on this barrier island known for its shell beaches.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-82.111512, 26.443397,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Atlanta, Georgia',
+            'sortBy': 'United States, Georgia, Atlanta',
+            'localname': null,
             'placeType': 'Future',
-            'description': `🤞 Future Location. Lahore is Pakistan's cultural capital, renowned for the Badshahi Mosque, Lahore Fort, and vibrant food scene along the famous Food Street.`
+            'description': `🤞 Future Location. Planned work trip to Atlanta, Georgia in the Greater Atlanta Metro Area.`
         },
         'geometry': {
             'type': 'Point',
-            'coordinates': [74.3587, 31.5204],
+            'coordinates': [-84.3880, 33.7490],
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Chicago, Illinois',
+            'sortBy': 'United States, Illinois, Chicago',
+            'localname': null,
+            'placeType': 'Work',
+            'description': `Attended a professional conference in this major midwestern city. Notable for its distinctive architecture and diverse culinary scene. Also, when there, try the Vienna hotdog with everything on it. Very delicious at Portillo's!`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-87.629798, 41.878114,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Des Moines, Iowa',
+            'sortBy': 'United States, Iowa, Des Moines',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `Visited Iowa's capital city during a cross-country journey.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-93.6058276, 41.5912062,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Wichita, Kansas',
+            'sortBy': 'United States, Kansas, Wichita',
+            'localname': null,
+            'placeType': 'Home',
+            'description': `Former residence in Kansas, initial US relocation through Raytheon Aerospace.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-97.330053, 37.687176,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Annapolis, Maryland',
+            'sortBy': 'United States, Maryland, Annapolis',
+            'localname': null,
+            'placeType': 'Work',
+            'description': `Attended a corporate IT department meeting in this historic Maryland capital city.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-76.492183, 38.978445,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Baltimore, Maryland',
+            'sortBy': 'United States, Maryland, Baltimore',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `The Inner Harbor is located at the mouth of Jones Falls, creating the wide and short northwest branch of the Patapsco River. The district includes any water west of a line drawn between the foot of President Street and the American Visionary Art Museum. Visited this historic waterfront district during multiple trips to the area.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-76.6171139, 39.2827433,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Boston, Massachusetts',
+            'sortBy': 'United States, Massachusetts, Boston',
+            'localname': null,
+            'placeType': 'Work',
+            'description': `Attended a professional conference in this historic Massachusetts capital with my former coworker, Sally.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-71.05888, 42.360083,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Olive Branch, Mississippi',
+            'sortBy': 'United States, Mississippi, Olive Branch',
+            'localname': null,
+            'placeType': 'Work',
+            'description': `Attended The Nature Conservancy's Science Conference in October 2011.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-89.829532, 34.96176,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Saint Louis, Missouri',
+            'sortBy': 'United States, Missouri, Saint Louis',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `Missouri's second-largest city, visited on multiple occasions.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-90.199404, 38.627003,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Omaha, Nebraska',
+            'sortBy': 'United States, Nebraska, Omaha',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `Visited family members during cross-country travels to Colorado.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-95.934503, 41.256537,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Las Vegas, Nevada',
+            'sortBy': 'United States, Nevada, Las Vegas',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `Visited Nevada's entertainment capital known for its casinos and resorts.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-115.13983, 36.169941,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Albany, New York',
+            'sortBy': 'United States, New York, Albany',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `Visited this state capital during a travel excursion with Ute and Michael.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-73.755912, 42.651897,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'New York City, New York',
+            'sortBy': 'United States, New York, New York City',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `Visited for Broadway and Off-Broadway theatrical performances, the Statue of Liberty, and social engagements.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-74.005973, 40.712775,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Newburgh, New York',
+            'sortBy': 'United States, New York, Newburgh',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `Visited the Orange County Choppers showroom facility.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-74.0392206, 41.5032087,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Oklahoma City, Oklahoma',
+            'sortBy': 'United States, Oklahoma, Oklahoma City',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `Visited colleagues from Raytheon Aerospace during US travels.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-97.516428, 35.46756,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Houston, Texas',
+            'sortBy': 'United States, Texas, Houston',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `Visited Texas's largest city during family travels.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-95.369803, 29.760427,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Alexandria, Virginia',
+            'sortBy': 'United States, Virginia, Alexandria',
+            'localname': null,
+            'placeType': 'Home',
+            'description': `A historic city on the Potomac River, located just south of Washington, DC. Known for its well-preserved Old Town district featuring brick sidewalks and 18th- and 19th-century architecture.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-77.046921, 38.804836,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Arlington, Virginia',
+            'sortBy': 'United States, Virginia, Arlington',
+            'localname': null,
+            'placeType': 'Work',
+            'description': `Primary work location in the Washington, DC metropolitan area.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-77.1123516, 38.8829587,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Strasburg, Virginia',
+            'sortBy': 'United States, Virginia, Strasburg',
+            'localname': null,
+            'placeType': 'Travel',
+            'description': `Small town in Virginia's Shenandoah Valley, visited during family travels.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-78.3543833, 38.9926675,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Virginia Beach, Virginia',
+            'sortBy': 'United States, Virginia, Virginia Beach',
+            'localname': null,
+            'placeType': 'Home',
+            'description': `Former residence on Virginia's Atlantic coast, relocated here through work transfer.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-75.977985, 36.852926,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Charlotte Amalie, US Virgin Islands',
+            'sortBy': 'US Virgin Islands, Charlotte Amalie',
+            'localname': null,
+            'placeType': 'Future',
+            'description': `🤞 Future Location. The capital of the US Virgin Islands, known for its pristine beaches, turquoise waters, and Caribbean cuisine.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [-64.9391814, 18.3412971,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Hanoi, Vietnam',
+            'sortBy': 'Vietnam, Hanoi',
+            'localname': 'Hà Nội',
+            'placeType': 'Future',
+            'description': `🤞 Future Location. Vietnam's capital city, known for its centuries-old architecture and rich cultural heritage.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [105.83415, 21.02776,]
+        }
+    },
+    {
+        'type': 'Feature',
+        'properties': {
+            'place': 'Ho Chi Minh City/Saigon, Vietnam',
+            'sortBy': 'Vietnam, Ho Chi Minh City/Saigon',
+            'localname': 'Thành phố Hồ Chí Minh/Sài Gòn',
+            'placeType': 'Future',
+            'description': `🤞 Future Location. Vietnam's largest city, particularly interested in exploring the vibrant Bùi Viện street area.`
+        },
+        'geometry': {
+            'type': 'Point',
+            'coordinates': [106.62966, 10.82309,]
         }
     },
     ]
