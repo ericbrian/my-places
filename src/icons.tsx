@@ -59,6 +59,15 @@ export const CalendarIcon = makeIcon(
     </>,
 );
 
+export const CloseIcon = makeIcon(<path d="M18 6 6 18M6 6l12 12" />);
+
+export const ZoomInIcon = makeIcon(
+    <>
+        <circle cx="11" cy="11" r="7" />
+        <path d="m20 20-3.5-3.5M11 8v6M8 11h6" />
+    </>,
+);
+
 export const MapIcon = makeIcon(
     <>
         <path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z" />

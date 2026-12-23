@@ -6,54 +6,16 @@
   overflow: hidden;
 }
 
-.mapboxgl-popup {
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+/* Popup container: strip Mapbox's default chrome; the card supplies its own */
+.place-popup {
   z-index: 200;
 }
 
-.mapboxgl-popup-content {
-  padding: 0 !important;
-  border-radius: 16px;
-  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.25), 0 0 0 1px rgba(255, 255, 255, 0.4) inset;
-  background: #ffffff;
-  overflow: hidden;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-}
-
-.custom-popup .mapboxgl-popup-content {
-  width: 340px;
-}
-
-.custom-popup .mapboxgl-popup-close-button {
-  padding: 6px;
-  font-size: 16px;
-  font-weight: bold;
-  color: #ffffff !important;
-  background: rgba(0, 0, 0, 0.25) !important;
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  border-radius: 50%;
-  width: 28px;
-  height: 28px;
-  top: 12px !important;
-  right: 12px !important;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: background 0.2s ease, transform 0.2s ease;
-}
-
-.custom-popup .mapboxgl-popup-close-button:focus:not(:focus-visible) {
-  outline: none;
-}
-
-.custom-popup .mapboxgl-popup-close-button:hover {
-  background: rgba(0, 0, 0, 0.45) !important;
-  transform: scale(1.1);
-}
-
-.mapboxgl-popup-anchor-bottom .mapboxgl-popup-tip {
-  border-top-color: #ffffff;
+.place-popup .mapboxgl-popup-content {
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+  border-radius: 14px;
 }
 
 /* Animations for Map Markers */
@@ -119,8 +81,7 @@
   font-weight: 600;
 }
 
-.map-marker:hover .marker-tooltip,
-.map-marker.is-selected .marker-tooltip {
+.map-marker:not(.is-selected):hover .marker-tooltip {
   display: flex;
 }
 
@@ -182,75 +143,158 @@
   background: #334155;
 }
 
-/* ---------- Popup ---------- */
-.popup-header {
-  background: linear-gradient(135deg, var(--cat-color), var(--cat-gradient-end));
-  padding: 20px;
-  color: white;
-  display: flex;
-  align-items: center;
-  gap: 14px;
+/* ---------- Popup card ---------- */
+.place-card {
+  width: min(300px, calc(100vw - 48px));
+  box-sizing: border-box;
+  padding: 14px 16px 12px;
+  border-radius: 14px;
+  background:
+    linear-gradient(rgba(var(--cat-rgb), 0.09), rgba(var(--cat-rgb), 0) 72px),
+    #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  box-shadow: 0 18px 40px -12px rgba(15, 23, 42, 0.28), 0 4px 10px -4px rgba(15, 23, 42, 0.1);
+  color: #0f172a;
+  animation: popupIn 0.18s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.popup-icon {
-  flex-shrink: 0;
-  background: rgba(255, 255, 255, 0.25);
-  border-radius: 50%;
-  width: 48px;
-  height: 48px;
+/* Phone-sized screens: the card slides up from the bottom instead of floating on the map */
+.place-sheet {
+  position: fixed;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  z-index: 300;
+  display: flex;
+  justify-content: center;
+}
+
+.place-sheet .place-card {
+  width: 100%;
+  max-width: 480px;
+  animation: sheetIn 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes sheetIn {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes popupIn {
+  from { opacity: 0; transform: translateY(4px) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+
+.place-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.place-card-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 9px 3px 7px;
+  border-radius: 999px;
+  background: rgba(var(--cat-rgb), 0.14);
+  color: var(--cat-dark);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+}
+
+.place-card-close {
   display: flex;
   align-items: center;
   justify-content: center;
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  margin: -4px -6px -4px 0;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: #64748b;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
 }
 
-.popup-title {
-  flex: 1;
+.place-card-close:hover {
+  background: rgba(15, 23, 42, 0.07);
+  color: #0f172a;
 }
 
-.popup-title h3 {
-  margin: 0 0 4px 0;
-  font-size: 18px;
-  font-weight: 700;
-  line-height: 1.25;
-  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
-}
-
-.popup-title h4 {
+.place-card-name {
   margin: 0;
-  font-size: 14px;
-  font-weight: 400;
+  font-size: 19px;
+  font-weight: 750;
+  line-height: 1.2;
+  letter-spacing: -0.2px;
+}
+
+.place-card-region {
+  margin: 2px 0 0;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.place-card-localname {
+  margin: 4px 0 0;
+  font-size: 13px;
   font-style: italic;
-  opacity: 0.9;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+  color: #94a3b8;
 }
 
-.popup-body {
-  padding: 20px;
-  background: #ffffff;
+.place-card-description {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #eef2f6;
+  max-height: 180px;
+  overflow-y: auto;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: #475569;
 }
 
-.popup-description {
-  font-size: 14px;
-  line-height: 1.6;
-  color: #334155;
-  margin-bottom: 20px;
+.place-card-description a {
+  color: var(--cat-dark);
+  font-weight: 600;
 }
 
-.popup-pill {
+.place-card-footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+
+.place-card-zoom {
   display: inline-flex;
   align-items: center;
-  padding: 4px 14px;
-  background-color: rgba(var(--cat-rgb), 0.12);
+  gap: 5px;
+  padding: 5px 9px;
+  margin-right: -6px;
+  border: none;
+  border-radius: 7px;
+  background: transparent;
   color: var(--cat-dark);
-  border: 1.5px solid rgba(var(--cat-rgb), 0.3);
-  border-radius: 20px;
-  font-size: 11px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.8px;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.place-card-zoom:hover {
+  background: rgba(var(--cat-rgb), 0.1);
+}
+
+.place-card-close:focus-visible,
+.place-card-zoom:focus-visible {
+  outline: 2px solid var(--cat-color);
+  outline-offset: 1px;
 }
 
 /* ---------- Title & control panel ---------- */

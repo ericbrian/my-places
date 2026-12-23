@@ -1,4 +1,4 @@
-import { useState, useRef, useMemo } from "react";
+import { useState, useRef, useMemo, useCallback } from "react";
 import Map, { Marker } from "react-map-gl/mapbox";
 import type { MapRef } from "react-map-gl/mapbox";
 import Supercluster from "supercluster";
@@ -74,6 +74,14 @@ function MapComponent() {
         return clusterIndex.getClusters(bbox, Math.floor(viewState.zoom));
     }, [clusterIndex, viewState]);
 
+    const closePopup = useCallback(() => setSelected(null), []);
+
+    const zoomToSelected = () => {
+        if (!selected) return;
+        const { longitude, latitude } = selected;
+        setViewState((prev) => ({ ...prev, longitude, latitude, zoom: Math.max(prev.zoom, 11) }));
+    };
+
     const zoomIntoCluster = (clusterId: number, longitude: number, latitude: number) => {
         const zoom = clusterIndex.getClusterExpansionZoom(clusterId);
         setViewState((prev) => ({ ...prev, longitude, latitude, zoom: Math.min(zoom, 18) }));
@@ -135,7 +143,7 @@ function MapComponent() {
                 );
             })}
 
-            {selected && <PlacePopup place={selected} onClose={() => setSelected(null)} />}
+            {selected && <PlacePopup place={selected} onClose={closePopup} onZoom={zoomToSelected} />}
 
             <div className="glass-panel site-title">
                 <h1>
