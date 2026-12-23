@@ -62,7 +62,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Austria, Salzburg',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Historic Austrian city known for its baroque architecture and as the birthplace of Mozart. Visited for tourism and entertainment venues.`
+            'description': `Historic Austrian city known for its baroque architecture and as the birthplace of Mozart. Visited for tourism and entertainment venues. It's also where The Sound of Music was filmed, so the hills are, as advertised, alive.`
         },
         'geometry': {
             'type': 'Point',
@@ -118,7 +118,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Canada, Vancouver',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Major Canadian west coast city visited during family travels.`
+            'description': `Major Canadian west coast city visited during family travels. Mountains, ocean, and rain, frequently all before lunch.`
         },
         'geometry': {
             'type': 'Point',
@@ -188,7 +188,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Denmark, Nakskov',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Danish town on the island of Lolland, visited during personal travels.`
+            'description': `Danish town on the island of Lolland, visited during personal travels. Yes, Lolland is a real place, and no, it does not get less funny.`
         },
         'geometry': {
             'type': 'Point',
@@ -216,7 +216,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'France, Colmar',
             'localname': null,
             'placeType': 'Travel',
-            'description': `A picturesque town in the Alsace region of France, known for its well-preserved medieval and early Renaissance architecture. Visited with my school's marching band.`
+            'description': `A picturesque town in the Alsace region of France, known for its well-preserved medieval and early Renaissance architecture. Visited with my school's marching band. Colmar is also the birthplace of Frédéric Bartholdi, designer of the Statue of Liberty, so the town is used to big, loud, attention-grabbing projects. Like a marching band.`
         },
         'geometry': {
             'type': 'Point',
@@ -230,7 +230,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'France, Heillecourt',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Partner city of Neuhofen, visited as part of cultural exchange initiatives with Ute and Michael.`
+            'description': `Partner city of Neuhofen, visited as part of cultural exchange initiatives with Ute and Michael. Town twinning: international diplomacy for small towns, conducted largely over dinner.`
         },
         'geometry': {
             'type': 'Point',
@@ -244,7 +244,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'France, Metz',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Historic city in northeastern France visited as part of school band performances.`
+            'description': `Historic city in northeastern France visited as part of school band performances. Its Gothic cathedral has one of the largest expanses of stained glass in the world, earning it the nickname "the Good Lord's Lantern".`
         },
         'geometry': {
             'type': 'Point',
@@ -258,7 +258,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'France, Nancy',
             'localname': null,
             'placeType': 'Travel',
-            'description': `A riverfront city in northeastern France's Grand Est region, known for its late baroque and art nouveau landmarks from its time as capital of the Duchy of Lorraine. The focal point is the 18th-century Place Stanislas with gilded wrought-iron gates and rococo fountains. Visited with school band.`
+            'description': `A riverfront city in northeastern France's Grand Est region, known for its late baroque and art nouveau landmarks from its time as capital of the Duchy of Lorraine. The focal point is the 18th-century Place Stanislas with gilded wrought-iron gates and rococo fountains. Visited with the school band, which brought even more brass to a square that already had plenty of gold.`
         },
         'geometry': {
             'type': 'Point',
@@ -300,7 +300,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'France, Strasbourg',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Historic city featuring a remarkable cathedral. Capital of the Alsace region.`
+            'description': `Historic city featuring a remarkable cathedral. Capital of the Alsace region. For more than two centuries, that cathedral was the tallest building in the world, which is a tough act for any city to follow.`
         },
         'geometry': {
             'type': 'Point',
@@ -314,7 +314,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'France, Wissembourg',
             'localname': 'Weißenburg',
             'placeType': 'Travel',
-            'description': `Picturesque town in Alsace near the German border.`
+            'description': `Picturesque town in Alsace, so close to the German border that the half-timbered houses and the menu may leave you unsure which country you're in.`
         },
         'geometry': {
             'type': 'Point',
@@ -328,7 +328,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Altrip',
             'localname': null,
             'placeType': 'Travel',
-            'description': `A small town near the Rhine River with family historical significance. The location previously housed a family-owned restaurant and includes camping areas near the riverfront.`
+            'description': `A small town near the Rhine River with family historical significance. The location previously housed a family-owned restaurant and includes camping areas near the riverfront. Small on the map, big in the family history.`
         },
         'geometry': {
             'type': 'Point',
@@ -342,7 +342,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Andechs',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Home to the historic Klosterbrauerei Andechs monastery, visited as part of an educational excursion led by Dr. Schmalzbauer for German language studies.`
+            'description': `Home to the historic Klosterbrauerei Andechs monastery, visited as part of an educational excursion led by Dr. Schmalzbauer for German language studies. A monastery brewery as a classroom: a bold and, frankly, inspired teaching choice.`
         },
         'geometry': {
             'type': 'Point',
@@ -356,7 +356,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Bad Dürkheim, Dürkheimer Fass',
             'localname': 'Dürkheimer Riesenfass',
             'placeType': 'Travel',
-            'description': `A giant wine barrel landmark and restaurant (Riesenfass) on the Brühlwiesen in Bad Dürkheim along the German Wine Route. Visited area many times during regional travels.`
+            'description': `A giant wine barrel landmark and restaurant (Riesenfass) on the Brühlwiesen in Bad Dürkheim along the German Wine Route. A restaurant inside a wine barrel answers a question nobody asked, and everyone is glad it did. Visited the area many times during regional travels.`
         },
         'geometry': {
             'type': 'Point',
@@ -384,7 +384,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Bernau am Chiemsee, Lake Chiemsee',
             'localname': null,
             'placeType': 'Travel',
-            'description': `A vacation destination visited during childhood, located at Bavaria's largest lake.`
+            'description': `A vacation destination visited during childhood, located at Bavaria's largest lake. Locals call it the "Bavarian Sea", presumably because "big lake" lacked drama.`
         },
         'geometry': {
             'type': 'Point',
@@ -412,7 +412,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Cologne',
             'localname': 'Köln',
             'placeType': 'Travel',
-            'description': `The city's medieval Catholic cathedral is the third-tallest church and tallest cathedral in the world, serving as a recognized landmark and pilgrimage destination. The cityscape features twelve Romanesque churches, and the city is famous for Eau de Cologne, produced here since 1709.`
+            'description': `The city's medieval Catholic cathedral is the third-tallest church and tallest cathedral in the world, serving as a recognized landmark and pilgrimage destination. Construction started in 1248 and finished in 1880, so nobody can accuse Cologne of rushing. The cityscape features twelve Romanesque churches, and the city has been producing Eau de Cologne since 1709, which explains the name.`
         },
         'geometry': {
             'type': 'Point',
@@ -426,7 +426,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Duisburg',
             'localname': null,
             'placeType': 'Travel',
-            'description': `An industrial city in the Ruhr area of Germany, visited during personal travels.`
+            'description': `An industrial city in the Ruhr area of Germany, visited during personal travels. Home to Europe's largest inland port: not exactly romantic, but extremely good at logistics.`
         },
         'geometry': {
             'type': 'Point',
@@ -440,7 +440,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Düsseldorf',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Major city on the Rhine River, visited during family member's business travels.`
+            'description': `Major city on the Rhine River, visited during a family member's business travels. Düsseldorf and Cologne have a famously friendly rivalry, in the sense that it is not friendly at all.`
         },
         'geometry': {
             'type': 'Point',
@@ -454,7 +454,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Frankenthal',
             'localname': null,
             'placeType': 'Travel',
-            'description': `A town in the Rhineland-Palatinate region where friends previously resided.`
+            'description': `A town in the Rhineland-Palatinate region where friends previously lived. Friends move on; the pin stays.`
         },
         'geometry': {
             'type': 'Point',
@@ -468,7 +468,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Frankfurt',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Major financial center of Germany, visited for various purposes including the US Embassy, zoo, and botanical gardens.`
+            'description': `Major financial center of Germany, visited for various purposes, including the US Consulate General, the zoo, and the botanical gardens: a well-balanced itinerary of paperwork, animals, and plants.`
         },
         'geometry': {
             'type': 'Point',
@@ -482,7 +482,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Freising',
             'localname': null,
             'placeType': 'Travel',
-            'description': `A historic Bavarian town near Munich where I stayed with a friend when visiting Munich after university.`
+            'description': `A historic Bavarian town near Munich where I stayed with a friend when visiting Munich after university. Freising is home to Weihenstephan, which claims to be the world's oldest operating brewery, so the local hospitality has had some practice.`
         },
         'geometry': {
             'type': 'Point',
@@ -524,7 +524,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Heidelberg',
             'localname': null,
             'placeType': 'Travel',
-            'description': `A popular tourist destination renowned for its romantic cityscape, including Heidelberg Castle, the Philosophers' Walk, and the Baroque old town.`
+            'description': `A popular tourist destination renowned for its romantic cityscape, including Heidelberg Castle, the Philosophers' Walk, and the Baroque old town. Mark Twain stayed here and wrote about it, so we're in good company.`
         },
         'geometry': {
             'type': 'Point',
@@ -538,7 +538,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Herrenchiemsee',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Visited the palace of Ludwig II, designed as a replica of the Palace of Versailles.`
+            'description': `Visited the palace of Ludwig II, designed as a replica of the Palace of Versailles. Ludwig ran out of money before it was finished, which may be the most relatable thing a king has ever done.`
         },
         'geometry': {
             'type': 'Point',
@@ -552,7 +552,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Ingolstadt',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Visited archaeological sites as part of university studies in archaeology.`
+            'description': `Visited archaeological sites as part of university studies in archaeology. Ingolstadt is also where Mary Shelley's Victor Frankenstein studied and built his creature, so the town knows a thing or two about digging things up.`
         },
         'geometry': {
             'type': 'Point',
@@ -566,7 +566,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Limburgerhof',
             'localname': null,
             'placeType': 'Travel',
-            'description': `A town in the Rhineland-Palatinate region. Former workplace location during post-college job search period.`
+            'description': `A town in the Rhineland-Palatinate region. Former workplace location during my post-college job search period, proof that a job search really can take you places.`
         },
         'geometry': {
             'type': 'Point',
@@ -608,7 +608,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Mainz',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Capital of Rhineland-Palatinate, visited during family member's business layovers.`
+            'description': `Capital of Rhineland-Palatinate, visited during a family member's business layovers. Home of Johannes Gutenberg, without whom descriptions like this one would still be copied out by hand.`
         },
         'geometry': {
             'type': 'Point',
@@ -636,7 +636,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Mummelsee',
             'localname': null,
             'placeType': 'Travel',
-            'description': `A scenic lake in the Black Forest region, visited during family vacations.`
+            'description': `A scenic lake in the Black Forest region, visited during family vacations. According to legend, water nymphs live in it, which is about as Black Forest as it gets.`
         },
         'geometry': {
             'type': 'Point',
@@ -664,7 +664,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Munich, Oktoberfest',
             'localname': 'Theresienwiese',
             'placeType': 'Travel',
-            'description': `Visited the famous Oktoberfest folk festival on the Theresienwiese in Munich multiple times.`
+            'description': `Visited the famous Oktoberfest folk festival on the Theresienwiese in Munich multiple times. Despite the name, it mostly takes place in September, a detail best not debated after the second Maß.`
         },
         'geometry': {
             'type': 'Point',
@@ -706,7 +706,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Partnachklamm',
             'localname': null,
             'placeType': 'Travel',
-            'description': `The Partnach Gorge is a deep gorge carved by a mountain stream near Garmisch-Partenkirchen. Visited this natural attraction and nearby salt mines.`
+            'description': `The Partnach Gorge is a deep gorge carved by a mountain stream near Garmisch-Partenkirchen. Visited this natural attraction and nearby salt mines, for a day spent mostly between rocks or under them.`
         },
         'geometry': {
             'type': 'Point',
@@ -720,7 +720,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Rothenburg ob der Tauber',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Rothenburg ob der Tauber is a German town in northern Bavaria known for its medieval architecture. The town walls include many preserved gate houses and towers, plus a covered walkway on top. St. Jakob's Church houses an intricate, late Gothic altarpiece. The medieval Town Hall has a tower with panoramic views.`
+            'description': `Rothenburg ob der Tauber is a German town in northern Bavaria known for its medieval architecture, so well preserved it looks like it's waiting for a film crew. The town walls include many preserved gate houses and towers, plus a covered walkway on top. St. Jakob's Church houses an intricate, late Gothic altarpiece. The medieval Town Hall has a tower with panoramic views, available to anyone willing to earn them on the stairs.`
         },
         'geometry': {
             'type': 'Point',
@@ -748,7 +748,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Siedelsbrunn',
             'localname': null,
             'placeType': 'Travel',
-            'description': `A destination for winter day trips during family excursions.`
+            'description': `A destination for winter day trips during family excursions. Sleds optional, cold mandatory.`
         },
         'geometry': {
             'type': 'Point',
@@ -762,7 +762,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Speyer',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Founded by the Romans, it is one of Germany's oldest cities. Speyer Cathedral, a number of other churches, and the Altpörtel (old gate) dominate the Speyer landscape. In the cathedral, beneath the high altar, are the tombs of eight Holy Roman Emperors and German kings.`
+            'description': `Founded by the Romans, it is one of Germany's oldest cities. Speyer Cathedral, a number of other churches, and the Altpörtel (old gate) dominate the Speyer landscape. In the cathedral, beneath the high altar, are the tombs of eight Holy Roman Emperors and German kings, which makes it the most exclusive basement in Germany.`
         },
         'geometry': {
             'type': 'Point',
@@ -776,7 +776,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Stuttgart',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Capital of Baden-Württemberg, visited a friend during university period.`
+            'description': `Capital of Baden-Württemberg, visited a friend during my university years. Home to both Mercedes-Benz and Porsche, so even the traffic jams are expensive.`
         },
         'geometry': {
             'type': 'Point',
@@ -790,7 +790,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Titisee',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Lake resort in the Black Forest region, visited during childhood family vacations.`
+            'description': `Lake resort in the Black Forest region, visited during childhood family vacations. Generations of English-speaking tourists have giggled at the name. We are above that. Mostly.`
         },
         'geometry': {
             'type': 'Point',
@@ -804,7 +804,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Trier',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Founded by the Celts in the late 4th century BC as Treuorum and conquered 300 years later by the Romans, who renamed it Augusta Treverorum ("The City of Augustus among the Treveri"), Trier is considered Germany's oldest city.`
+            'description': `Founded by the Celts in the late 4th century BC as Treuorum and conquered 300 years later by the Romans, who renamed it Augusta Treverorum ("The City of Augustus among the Treveri"), presumably to keep anyone from saying it out loud. Trier is considered Germany's oldest city, and it will mention this.`
         },
         'geometry': {
             'type': 'Point',
@@ -818,7 +818,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Viernheim, Rhein-Neckar-Zentrum',
             'localname': null,
             'placeType': 'Travel',
-            'description': `A large shopping mall in Viernheim (RNZ) near the A659/A6 interchange in the Rhine-Neckar region. Used to frequent this location for shopping and eating Currywurst.`
+            'description': `A large shopping mall in Viernheim (RNZ) near the A659/A6 interchange in the Rhine-Neckar region. Used to frequent this location for shopping and eating Currywurst, not necessarily in that order of importance.`
         },
         'geometry': {
             'type': 'Point',
@@ -832,7 +832,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Wald-Michelbach',
             'localname': null,
             'placeType': 'Travel',
-            'description': `A destination for winter day trips during family excursions.`
+            'description': `A destination for winter day trips during family excursions. Siedelsbrunn is actually part of Wald-Michelbach, so technically this pin got visited twice.`
         },
         'geometry': {
             'type': 'Point',
@@ -846,7 +846,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Worms',
             'localname': null,
             'placeType': 'Travel',
-            'description': `A pre-Roman foundation and one of the oldest cities in northern Europe. Former capital of the Kingdom of the Burgundians in the early fifth century and setting for medieval legends including the Nibelungenlied. Home to a Roman Catholic bishopric since 614 and an important palatinate of Charlemagne. Worms Cathedral exemplifies Romanesque architecture.`
+            'description': `A pre-Roman foundation and one of the oldest cities in northern Europe. Former capital of the Kingdom of the Burgundians in the early fifth century and setting for medieval legends including the Nibelungenlied. Home to a Roman Catholic bishopric since 614 and an important palatinate of Charlemagne. Worms Cathedral exemplifies Romanesque architecture. And yes, Martin Luther was summoned to the Diet of Worms in 1521, which sounds like the worst meal in history.`
         },
         'geometry': {
             'type': 'Point',
@@ -986,7 +986,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Italy, Como',
             'localname': null,
             'placeType': 'Travel',
-            'description': `A charming city at the southern tip of Lake Como in Lombardy, northern Italy. Known for its beautiful cathedral, historic old town, and as a gateway to the stunning Lake Como region. Visited in 2025.`
+            'description': `A charming city at the southern tip of Lake Como in Lombardy, northern Italy. Known for its beautiful cathedral, historic old town, and as a gateway to the stunning Lake Como region. Visited in 2025. George Clooney has a villa on the lake; the invitation must have gotten lost in the mail.`
         },
         'geometry': {
             'type': 'Point',
@@ -1000,7 +1000,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Italy, Florence, Uffizi Galleries',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Visited one of Italy's most famous art museums, home to Renaissance masterpieces including Botticelli's Birth of Venus.`
+            'description': `Visited one of Italy's most famous art museums, home to Renaissance masterpieces including Botticelli's Birth of Venus, in which the goddess arrives on a giant scallop shell wearing nothing but a remarkably well-placed amount of hair. Plan for plenty of time: the Renaissance does not hurry.`
         },
         'geometry': {
             'type': 'Point',
@@ -1014,7 +1014,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Italy, Lake Como, Gera Lario',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Lake Como, of glacial origin in Lombardy, Italy, is the third-largest Italian lake. Known for its distinctive 'Y' shape and as a popular retreat featuring numerous villas and palaces along its shores. Vacation destination in 2024.`
+            'description': `Lake Como, of glacial origin in Lombardy, Italy, is the third-largest Italian lake. Known for its distinctive "Y" shape and as a popular retreat featuring numerous villas and palaces along its shores. Vacation destination in 2024. A lake shaped like a Y, which is also what everyone asks when it's time to leave.`
         },
         'geometry': {
             'type': 'Point',
@@ -1042,7 +1042,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Italy, Milan',
             'localname': 'Milano',
             'placeType': 'Travel',
-            'description': `Italy's second-largest city and the capital of Lombardy, known for its historic center, Duomo di Milano, and role as a major cultural and business hub. Visited in 2025.`
+            'description': `Italy's second-largest city and the capital of Lombardy, known for its historic center, Duomo di Milano, and role as a major cultural and business hub. Visited in 2025. The Duomo took nearly six centuries to complete, which makes Cologne look downright punctual.`
         },
         'geometry': {
             'type': 'Point',
@@ -1056,7 +1056,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Italy, Morbegno',
             'localname': null,
             'placeType': 'Travel',
-            'description': `A historic town in the Valtellina valley in Lombardy, northern Italy. Located at the foot of the Alps, known for its medieval architecture and as a gateway to the beautiful mountain valleys. Visited in 2025.`
+            'description': `A historic town in the Valtellina valley in Lombardy, northern Italy. Located at the foot of the Alps, known for its medieval architecture and as a gateway to the beautiful mountain valleys. Visited in 2025. Valtellina is famous for its Bitto and Casera cheeses, so the gateway is well stocked.`
         },
         'geometry': {
             'type': 'Point',
@@ -1070,7 +1070,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Italy, Pesaro',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Coastal city on the Adriatic Sea, visited during family vacations.`
+            'description': `Coastal city on the Adriatic Sea, visited during family vacations. Birthplace of the composer Gioachino Rossini, who retired from opera early and devoted himself to food. A man with priorities.`
         },
         'geometry': {
             'type': 'Point',
@@ -1084,7 +1084,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Italy, Pisa',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Visited the famous Leaning Tower during business travels in the region.`
+            'description': `Visited the famous Leaning Tower during business travels in the region. It has been leaning since construction began in the 1170s and has, so far, politely declined to fall over.`
         },
         'geometry': {
             'type': 'Point',
@@ -1098,7 +1098,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Italy, Riccione',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Popular resort town on the Adriatic coast, visited during multiple summer family vacations.`
+            'description': `Popular resort town on the Adriatic coast, visited during multiple summer family vacations. Home of beach umbrellas lined up so precisely you could use them to calibrate a ruler.`
         },
         'geometry': {
             'type': 'Point',
@@ -1112,7 +1112,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Italy, Venice',
             'localname': 'Venezia',
             'placeType': 'Travel',
-            'description': `Built on a group of 118 small islands separated by canals and linked by over 400 bridges. Visited during business travels in the region.`
+            'description': `Built on a group of 118 small islands separated by canals and linked by over 400 bridges. Visited during business travels in the region. An excellent city for walking, provided you enjoy getting lost on purpose.`
         },
         'geometry': {
             'type': 'Point',
@@ -1126,7 +1126,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Italy, Verona',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Historic Italian city visited during business travels in the region.`
+            'description': `Historic Italian city visited during business travels in the region. Home of Juliet's balcony, which was added in the 20th century for a fictional character. Let's not ruin it for anyone.`
         },
         'geometry': {
             'type': 'Point',
@@ -1150,11 +1150,11 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Piazza della Biade, Vicenza, Italy',
-            'sortBy': 'Italy, Vicenza, Piazza della Biade',
+            'place': 'Piazza delle Biade, Vicenza, Italy',
+            'sortBy': 'Italy, Vicenza, Piazza delle Biade',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Historic square in downtown Vicenza explored during travels.`
+            'description': `Historic square in downtown Vicenza explored during travels. In Vicenza, it's hard to throw a gelato without hitting something designed by Palladio.`
         },
         'geometry': {
             'type': 'Point',
@@ -1168,7 +1168,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Italy, Vicenza, Santuario della Madonna di Monte Berico',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Visited this important Catholic pilgrimage site overlooking Vicenza.`
+            'description': `Visited this important Catholic pilgrimage site overlooking Vicenza. Great views, and the climb up counts as a small penance.`
         },
         'geometry': {
             'type': 'Point',
@@ -1280,7 +1280,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Netherlands, Amsterdam',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Visited multiple times as part of school band performances at the Bloemencorso Bollenstreek, one of the world's largest flower parades. This annual event occurs in late April, with a route from Noordwijk to Haarlem.`
+            'description': `Visited multiple times as part of school band performances at the Bloemencorso Bollenstreek, one of the world's largest flower parades. This annual event occurs in late April, with a route from Noordwijk to Haarlem. Marching with a brass section through a parade of flowers is about as cheerful as music gets.`
         },
         'geometry': {
             'type': 'Point',
@@ -1294,7 +1294,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Netherlands, Rotterdam',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Major port city visited for business operations related to helicopter shipping logistics.`
+            'description': `Major port city visited for business operations related to helicopter shipping logistics. Rotterdam has Europe's largest port, so if you need to ship a helicopter, this is where you go.`
         },
         'geometry': {
             'type': 'Point',
@@ -1406,7 +1406,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'San Marino, San Marino',
             'localname': null,
             'placeType': 'Travel',
-            'description': `A mountainous microstate surrounded by north-central Italy. Among the world's oldest republics, it retains much of its historic architecture. Visited during Italian vacations.`
+            'description': `A mountainous microstate surrounded by north-central Italy. Among the world's oldest republics, it retains much of its historic architecture. Visited during Italian vacations. San Marino dates its founding to 301 AD, so it has had a lot of practice at being a republic.`
         },
         'geometry': {
             'type': 'Point',
@@ -1448,7 +1448,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Spain, Lloret de Mar',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Coastal resort town on the Costa Brava visited during an educational spring break trip.`
+            'description': `Coastal resort town on the Costa Brava visited during an educational spring break trip. "Educational spring break at a beach resort" is a phrase that deserves a closer look, but we'll let it stand.`
         },
         'geometry': {
             'type': 'Point',
@@ -1476,7 +1476,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Switzerland, Lake Lucerne',
             'localname': 'Vierwaldstättersee',
             'placeType': 'Travel',
-            'description': `Surrounded by popular excursion mountains, Lake Lucerne offers Switzerland's greatest scenic variety. The landscape is reminiscent of fjords while maintaining a mild lake climate.`
+            'description': `Surrounded by popular excursion mountains, Lake Lucerne offers Switzerland's greatest scenic variety. The landscape is reminiscent of fjords while maintaining a mild lake climate. Its German name, Vierwaldstättersee, is longer than some of the villages on its shore.`
         },
         'geometry': {
             'type': 'Point',
@@ -1616,7 +1616,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United Kingdom, London',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Visited the United Kingdom's capital city during a friend's educational residency.`
+            'description': `Visited the United Kingdom's capital city during a friend's educational residency. Free museums, world-class theatre, and weather that encourages you to enjoy both indoors.`
         },
         'geometry': {
             'type': 'Point',
@@ -1658,7 +1658,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, Arkansas, Little Rock',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Visited the William J. Clinton Presidential Library and Museum, featuring impressive architecture and informative exhibits. Explored the charming downtown area.`
+            'description': `Visited the William J. Clinton Presidential Library and Museum, featuring impressive architecture and informative exhibits. The building was designed to evoke a "bridge to the 21st century", Clinton's campaign slogan in architectural form. Explored the charming downtown area.`
         },
         'geometry': {
             'type': 'Point',
@@ -1672,7 +1672,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, California, Bakersfield',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Visited family members residing in this Central Valley community.`
+            'description': `Visited family members residing in this Central Valley community, home of the "Bakersfield sound" in country music.`
         },
         'geometry': {
             'type': 'Point',
@@ -1700,7 +1700,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, California, Long Beach',
             'localname': null,
             'placeType': 'Travel',
-            'description': `A coastal getaway in Southern California, often visited to catch up with family and enjoy the ocean breeze.`
+            'description': `A coastal getaway in Southern California, often visited to catch up with family and enjoy the ocean breeze. Also home to the Queen Mary, an ocean liner that retired here in 1967 and has been enjoying the view ever since.`
         },
         'geometry': {
             'type': 'Point',
@@ -1728,7 +1728,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, California, San Francisco',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Major California city visited during US vacation travels.`
+            'description': `Major California city visited during US vacation travels. Mark Twain supposedly said the coldest winter he ever spent was a summer in San Francisco. He probably never said it, but it's still accurate.`
         },
         'geometry': {
             'type': 'Point',
@@ -1798,7 +1798,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, District of Columbia, Washington',
             'localname': null,
             'placeType': 'Travel',
-            'description': `The heart of U.S. history and politics. I've visited frequently to explore the Smithsonian museums, the iconic monuments on the National Mall, and the vibrant neighborhoods of Capitol Hill and Georgetown.`
+            'description': `The heart of U.S. history and politics. I've visited frequently to explore the Smithsonian museums, the iconic monuments on the National Mall, and the vibrant neighborhoods of Capitol Hill and Georgetown. The Smithsonian museums are free, which is a rare bargain in a city that runs on budgets.`
         },
         'geometry': {
             'type': 'Point',
@@ -1812,7 +1812,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, Florida, Cape Coral',
             'localname': null,
             'placeType': 'Travel',
-            'description': `A vacation destination on Florida's Gulf Coast I visited with Ute and Michael.`
+            'description': `A vacation destination on Florida's Gulf Coast I visited with Ute and Michael. Cape Coral has over 400 miles of canals, more than Venice, though with noticeably fewer gondoliers.`
         },
         'geometry': {
             'type': 'Point',
@@ -1826,7 +1826,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, Florida, Daytona Beach',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Visited this Atlantic coast city known for its motor sports and beach activities with Ute and Michael.`
+            'description': `Visited this Atlantic coast city known for its motor sports and beach activities with Ute and Michael. Daytona used to race cars directly on the beach, which is exactly as sandy as it sounds.`
         },
         'geometry': {
             'type': 'Point',
@@ -1854,7 +1854,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, Florida, Key West',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Visited the southernmost city in the continental United States.`
+            'description': `Visited the southernmost city in the continental United States. There's a buoy marking the "Southernmost Point", and usually a line of tourists waiting to prove they were there.`
         },
         'geometry': {
             'type': 'Point',
@@ -1868,7 +1868,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, Florida, Miami',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Major city in southeastern Florida, visited as a vacation destination.`
+            'description': `Major city in southeastern Florida, visited as a vacation destination. Pack sunscreen and a healthy respect for humidity.`
         },
         'geometry': {
             'type': 'Point',
@@ -1882,7 +1882,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, Florida, Orlando',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Vacation destination featuring visits to Walt Disney World theme parks.`
+            'description': `Vacation destination featuring visits to Walt Disney World theme parks. Disney World covers more ground than Manhattan, so comfortable shoes are not optional.`
         },
         'geometry': {
             'type': 'Point',
@@ -1896,7 +1896,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, Florida, Sanibel Island',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Visited J.N. 'Ding' Darling National Wildlife Refuge on this barrier island known for its shell beaches.`
+            'description': `Visited J.N. "Ding" Darling National Wildlife Refuge on this barrier island known for its shell beaches. Shell hunting is taken so seriously here that the bent-over search posture has a name: the "Sanibel Stoop".`
         },
         'geometry': {
             'type': 'Point',
@@ -1938,7 +1938,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, Iowa, Des Moines',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Visited Iowa's capital city during a cross-country journey.`
+            'description': `Visited Iowa's capital city during a cross-country journey. The name is usually traced to French for "of the monks", which is not what most people guess.`
         },
         'geometry': {
             'type': 'Point',
@@ -1980,7 +1980,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, Maryland, Baltimore',
             'localname': null,
             'placeType': 'Travel',
-            'description': `The Inner Harbor is located at the mouth of Jones Falls, creating the wide and short northwest branch of the Patapsco River. The district includes any water west of a line drawn between the foot of President Street and the American Visionary Art Museum. Visited this historic waterfront district during multiple trips to the area.`
+            'description': `The Inner Harbor is located at the mouth of Jones Falls, creating the wide and short northwest branch of the Patapsco River. Officially, the district includes any water west of a line drawn between the foot of President Street and the American Visionary Art Museum, a level of precision usually reserved for property disputes. Visited this historic waterfront district during multiple trips to the area.`
         },
         'geometry': {
             'type': 'Point',
@@ -2022,7 +2022,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, Missouri, Saint Louis',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Missouri's second-largest city, visited on multiple occasions.`
+            'description': `Missouri's second-largest city, visited on multiple occasions. Home of the Gateway Arch, which is exactly as wide as it is tall (630 feet), in case that ever comes up at trivia night.`
         },
         'geometry': {
             'type': 'Point',
@@ -2036,7 +2036,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, Nebraska, Omaha',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Visited family members during cross-country travels to Colorado.`
+            'description': `Visited family members during cross-country travels to Colorado. Omaha is often credited with inventing the Reuben sandwich, a claim New York would like to discuss.`
         },
         'geometry': {
             'type': 'Point',
@@ -2050,7 +2050,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, Nevada, Las Vegas',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Visited Nevada's entertainment capital known for its casinos and resorts.`
+            'description': `Visited Nevada's entertainment capital known for its casinos and resorts. What happens there stays there, which is why this description is so short.`
         },
         'geometry': {
             'type': 'Point',
@@ -2064,7 +2064,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, New York, Albany',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Visited this state capital during a travel excursion with Ute and Michael.`
+            'description': `Visited this state capital during a travel excursion with Ute and Michael. Many people assume New York City is the capital of New York. Albany would like a word.`
         },
         'geometry': {
             'type': 'Point',
@@ -2078,7 +2078,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, New York, New York City',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Visited for Broadway and Off-Broadway theatrical performances, the Statue of Liberty, and social engagements.`
+            'description': `Visited for Broadway and Off-Broadway theatrical performances, the Statue of Liberty, and social engagements. On and off Broadway covers most of the ways to sit in the dark with strangers and enjoy it.`
         },
         'geometry': {
             'type': 'Point',
@@ -2092,7 +2092,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, New York, Newburgh',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Visited the Orange County Choppers showroom facility.`
+            'description': `Visited the Orange County Choppers showroom facility, made famous by the TV show American Chopper, where custom motorcycles were built and tempers were lost on camera.`
         },
         'geometry': {
             'type': 'Point',
@@ -2106,7 +2106,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, Oklahoma, Oklahoma City',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Visited colleagues from Raytheon Aerospace during US travels.`
+            'description': `Visited colleagues from Raytheon Aerospace during US travels. Oklahoma City is where the parking meter was invented, in 1935, so you can thank it the next time you're feeding one.`
         },
         'geometry': {
             'type': 'Point',
@@ -2120,7 +2120,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, Texas, Houston',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Visited Texas's largest city during family travels.`
+            'description': `Visited Texas's largest city during family travels. "Houston" was the first word spoken from the surface of the Moon, which is more than most cities can say.`
         },
         'geometry': {
             'type': 'Point',
@@ -2162,7 +2162,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, Virginia, Strasburg',
             'localname': null,
             'placeType': 'Travel',
-            'description': `Small town in Virginia's Shenandoah Valley, visited during family travels.`
+            'description': `Small town in Virginia's Shenandoah Valley, visited during family travels. Not to be confused with Strasbourg, France, also on this map. We like our Strasburgs varied.`
         },
         'geometry': {
             'type': 'Point',
