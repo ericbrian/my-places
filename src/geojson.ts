@@ -20,7 +20,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Albania, Tirana',
             'localname': 'Tiranë',
             'placeType': 'Future',
-            'description': `🤞 Future Location. Albania's vibrant capital, known for its colorful Ottoman and Soviet-era architecture, bustling Skanderbeg Square, and proximity to stunning mountain landscapes.`
+            'description': `🤞 Future Location. Albania's vibrant capital, known for its colorful Ottoman and Soviet-era architecture, bustling Skanderbeg Square, and proximity to stunning mountain landscapes. In the early 2000s the city painted its drab Soviet-era blocks in bright colors, possibly the most cheerful act of urban planning on record.`
         },
         'geometry': {
             'type': 'Point',
@@ -34,7 +34,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Andorra, Andorra la Vella',
             'localname': null,
             'placeType': 'Future',
-            'description': `🤞 Future Location. Interested in visiting the Caldea Spa Center, a comprehensive thermal spring complex featuring indoor and outdoor pools, hydrotherapy facilities, Turkish baths, and massage services.`
+            'description': `🤞 Future Location. Interested in visiting the Caldea Spa Center, a comprehensive thermal spring complex featuring indoor and outdoor pools, hydrotherapy facilities, Turkish baths, and massage services. Andorra has no airport of its own, so getting there takes some effort, which is exactly why the spa part sounds so appealing.`
         },
         'geometry': {
             'type': 'Point',
@@ -48,7 +48,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Argentina, Buenos Aires',
             'localname': null,
             'placeType': 'Future',
-            'description': `🤞 Future Location. Argentina's capital city, known for its European-influenced architecture and rich cultural heritage.`
+            'description': `🤞 Future Location. Argentina's capital city, known for its European-influenced architecture and rich cultural heritage. Dinner here traditionally starts around 10 p.m., so pack patience and a snack.`
         },
         'geometry': {
             'type': 'Point',
@@ -104,7 +104,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Botswana, Gaborone',
             'localname': null,
             'placeType': 'Future',
-            'description': `🤞 Future Location. The capital and largest city of Botswana.`
+            'description': `🤞 Future Location. The capital and largest city of Botswana. That's the full extent of my research so far, which is exactly why it's on the list.`
         },
         'geometry': {
             'type': 'Point',
@@ -132,7 +132,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Costa Rica, San José',
             'localname': null,
             'placeType': 'Future',
-            'description': `🤞 Future Location. The capital and largest city of Costa Rica.`
+            'description': `🤞 Future Location. The capital and largest city of Costa Rica. Costa Rica abolished its army in 1948 and appears to be doing just fine.`
         },
         'geometry': {
             'type': 'Point',
@@ -146,7 +146,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Croatia, Dubrovnik',
             'localname': null,
             'placeType': 'Future',
-            'description': `🤞 Future Location. Known as the "Pearl of the Adriatic," I'm eager to walk along its ancient city walls and explore the well-preserved medieval Old Town.`
+            'description': `🤞 Future Location. Known as the "Pearl of the Adriatic," I'm eager to walk along its ancient city walls and explore the well-preserved medieval Old Town. Game of Thrones fans know it as King's Landing, minus the dragons.`
         },
         'geometry': {
             'type': 'Point',
@@ -160,7 +160,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Czechia, Carlsbad',
             'localname': 'Karlovy Vary',
             'placeType': 'Future',
-            'description': `🤞 Future Location. The most visited spa town in the Czech Republic, featuring numerous hot springs. The historic city center and spa cultural landscape are protected as an urban monument reservation.`
+            'description': `🤞 Future Location. The most visited spa town in the Czech Republic, featuring numerous hot springs. The historic city center and spa cultural landscape are protected as an urban monument reservation. Better known locally as Karlovy Vary, it's also the home of Becherovka herbal liqueur, for when the spa water alone isn't quite enough.`
         },
         'geometry': {
             'type': 'Point',
@@ -174,7 +174,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Czechia, Prague',
             'localname': 'Praha',
             'placeType': 'Future',
-            'description': `🤞 Future Location. The capital city of the Czech Republic, known for its Old Town Square, colorful baroque buildings, and medieval Astronomical Clock.`
+            'description': `🤞 Future Location. The capital city of the Czech Republic, known for its Old Town Square, colorful baroque buildings, and medieval Astronomical Clock. The Astronomical Clock has been running since 1410 and still draws a crowd every hour, which is more than most clocks can say.`
         },
         'geometry': {
             'type': 'Point',
@@ -202,7 +202,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Finland, Helsinki',
             'localname': null,
             'placeType': 'Future',
-            'description': `🤞 Future Location. Finland's capital, notable for its distinctive architecture and temperate climate, with summer temperatures rarely exceeding the low 20s Celsius.`
+            'description': `🤞 Future Location. Finland's capital, notable for its distinctive architecture and temperate climate, with summer temperatures rarely exceeding the low 20s Celsius. Finland has an estimated three million saunas for about 5.5 million people, so the cool summers come with a built-in warm-up option.`
         },
         'geometry': {
             'type': 'Point',
@@ -272,7 +272,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'France, Paris',
             'localname': null,
             'placeType': 'Future',
-            'description': `🤞 Future Location. France's capital, renowned for its art, fashion, gastronomy, and culture.`
+            'description': `🤞 Future Location. France's capital, renowned for its art, fashion, gastronomy, and culture. When the Eiffel Tower went up, a group of prominent artists formally protested it as an eyesore. They lost.`
         },
         'geometry': {
             'type': 'Point',
@@ -370,7 +370,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Berlin',
             'localname': null,
             'placeType': 'Future',
-            'description': `🤞 Future Location. Germany's capital and largest city, a major cultural and historical center that has undergone significant transformation since reunification.`
+            'description': `🤞 Future Location. Germany's capital and largest city, a major cultural and historical center that has undergone significant transformation since reunification. Berlin has more bridges than Venice, a fact Berliners bring up a lot more often than Venetians do.`
         },
         'geometry': {
             'type': 'Point',
@@ -496,7 +496,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Glashütte',
             'localname': null,
             'placeType': 'Future',
-            'description': `🤞 Future Location. The historic center of German watchmaking, home to prestigious manufacturer A. Lange & Söhne.`
+            'description': `🤞 Future Location. The historic center of German watchmaking, home to prestigious manufacturer A. Lange & Söhne. A small town whose main industry is making time very, very expensive.`
         },
         'geometry': {
             'type': 'Point',
@@ -860,7 +860,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Ghana, Accra',
             'localname': null,
             'placeType': 'Future',
-            'description': `🤞 Future Location. I have a longstanding interest in visiting Ghana, inspired by conversations with a former neighbor from Neuhofen who was originally from this country.`
+            'description': `🤞 Future Location. I have a longstanding interest in visiting Ghana, inspired by conversations with a former neighbor from Neuhofen who was originally from this country. A neighbor's recommendation is the best kind of travel advice there is.`
         },
         'geometry': {
             'type': 'Point',
@@ -874,7 +874,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Greece, Athens',
             'localname': 'Αθήνα',
             'placeType': 'Future',
-            'description': `🤞 Future Location. The historic capital of Greece, home to numerous ancient monuments and archaeological sites.`
+            'description': `🤞 Future Location. The historic capital of Greece, home to numerous ancient monuments and archaeological sites. Athens has been inhabited for more than 3,000 years, so the city has heard every tourist question at least once.`
         },
         'geometry': {
             'type': 'Point',
@@ -888,7 +888,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Guatemala, Antigua',
             'localname': null,
             'placeType': 'Future',
-            'description': `🤞 Future Location. A small city surrounded by volcanoes in southern Guatemala, renowned for its preserved Spanish colonial architecture. Many buildings have been restored following the 1773 earthquake that ended Antigua's 200-year period as Guatemala's colonial capital.`
+            'description': `🤞 Future Location. A small city surrounded by volcanoes in southern Guatemala, renowned for its preserved Spanish colonial architecture. Many buildings have been restored following the 1773 earthquake that ended Antigua's 200-year period as Guatemala's colonial capital. Three volcanoes keep watch over the town, and one of them, Fuego, is still active, so the view comes with a hint of suspense.`
         },
         'geometry': {
             'type': 'Point',
@@ -902,7 +902,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Iceland, Reykjavík',
             'localname': null,
             'placeType': 'Future',
-            'description': `🤞 Future Location. Iceland's coastal capital, known for its dramatic landscapes and geothermal features.`
+            'description': `🤞 Future Location. Iceland's coastal capital, known for its dramatic landscapes and geothermal features. It's the world's northernmost capital of a sovereign state, where hot water comes straight out of the ground, with a faint smell of eggs for your trouble.`
         },
         'geometry': {
             'type': 'Point',
@@ -916,7 +916,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'India, Agra',
             'localname': 'आगरा',
             'placeType': 'Future',
-            'description': `🤞 Future Location. I am particularly interested in experiencing the Taj Mahal, one of the world's most iconic monuments, especially during moonlight viewing hours.`
+            'description': `🤞 Future Location. I am particularly interested in experiencing the Taj Mahal, one of the world's most iconic monuments, especially during moonlight viewing hours. Night viewings are offered only on a few nights around each full moon, so this trip requires consulting a lunar calendar.`
         },
         'geometry': {
             'type': 'Point',
@@ -930,7 +930,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'India, Jaipur',
             'localname': 'जयपुर',
             'placeType': 'Future',
-            'description': `🤞 Future Location. The capital of Rajasthan, known as the "Pink City" for its distinctive architecture.`
+            'description': `🤞 Future Location. The capital of Rajasthan, known as the "Pink City" for its distinctive architecture. The city was painted pink in 1876 to welcome the Prince of Wales, and it has been touching up the paint job ever since.`
         },
         'geometry': {
             'type': 'Point',
@@ -944,7 +944,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'India, New Delhi',
             'localname': 'नई दिल्ली',
             'placeType': 'Future',
-            'description': `🤞 Future Location. India's capital territory, containing the capital city New Delhi.`
+            'description': `🤞 Future Location. India's capital territory, containing the capital city New Delhi. The wider Delhi metropolitan area is home to more than 30 million people, so "a quiet afternoon" is a relative concept.`
         },
         'geometry': {
             'type': 'Point',
@@ -958,7 +958,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Ireland, Dublin',
             'localname': 'Baile Átha Cliath',
             'placeType': 'Future',
-            'description': `🤞 Future Location. I'd love to visit the "Fair City" to experience its rich literary history, vibrant music scene, and perhaps a pint at the Guinness Storehouse.`
+            'description': `🤞 Future Location. I'd love to visit the "Fair City" to experience its rich literary history, vibrant music scene, and perhaps a pint at the Guinness Storehouse. The Guinness Storehouse tour ends with a pint in a rooftop bar, which is how every museum visit should end.`
         },
         'geometry': {
             'type': 'Point',
@@ -972,7 +972,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Italy, Bari',
             'localname': null,
             'placeType': 'Future',
-            'description': `🤞 Future Location. One of the most significant cities in southern Italy, located on the Adriatic Sea coast.`
+            'description': `🤞 Future Location. One of the most significant cities in southern Italy, located on the Adriatic Sea coast. Bari's basilica holds the relics of Saint Nicholas, which technically makes it the final resting place of Santa Claus.`
         },
         'geometry': {
             'type': 'Point',
@@ -1182,7 +1182,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Japan, Kyoto',
             'localname': '京都市',
             'placeType': 'Future',
-            'description': `🤞 Future Location. I am very interested in exploring Kyoto, which served as Japan's capital for over a millennium. It is renowned for its classical Buddhist temples, stunning gardens, imperial palaces, and traditional wooden houses.`
+            'description': `🤞 Future Location. I am very interested in exploring Kyoto, which served as Japan's capital for over a millennium. It is renowned for its classical Buddhist temples, stunning gardens, imperial palaces, and traditional wooden houses. With around 1,600 Buddhist temples, "we'll just see the main ones" is a bold plan.`
         },
         'geometry': {
             'type': 'Point',
@@ -1196,7 +1196,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Japan, Tokyo',
             'localname': '東京都',
             'placeType': 'Future',
-            'description': `🤞 Future Location. Japan's capital and most populous metropolis.`
+            'description': `🤞 Future Location. Japan's capital and most populous metropolis. Its trains are so punctual that a delay of a few minutes can earn passengers an official note of apology.`
         },
         'geometry': {
             'type': 'Point',
@@ -1210,7 +1210,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Liechtenstein, Vaduz',
             'localname': null,
             'placeType': 'Future',
-            'description': `🤞 Future Location. The capital of Liechtenstein, located along the Rhine River.`
+            'description': `🤞 Future Location. The capital of Liechtenstein, located along the Rhine River. Liechtenstein is one of only two doubly landlocked countries in the world, so a beach day is not on the itinerary.`
         },
         'geometry': {
             'type': 'Point',
@@ -1224,7 +1224,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Luxembourg, Luxembourg',
             'localname': null,
             'placeType': 'Future',
-            'description': `🤞 Future Location. One of Europe's smallest sovereign nations and a major financial center.`
+            'description': `🤞 Future Location. One of Europe's smallest sovereign nations and a major financial center. In 2020 it became the first country to make all public transport free, a generous way to get around a very small country.`
         },
         'geometry': {
             'type': 'Point',
@@ -1252,7 +1252,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Monaco, Monaco',
             'localname': null,
             'placeType': 'Future',
-            'description': `🤞 Future Location. Home to the Prince's Palace, built in 1191 as a Genoese fortress. Throughout its dramatic history, it has been bombarded and besieged by many foreign powers.`
+            'description': `🤞 Future Location. Home to the Prince's Palace, built in 1191 as a Genoese fortress. Throughout its dramatic history, it has been bombarded and besieged by many foreign powers. In 1297, François Grimaldi captured the fortress disguised as a monk, arguably the boldest real-estate acquisition in European history.`
         },
         'geometry': {
             'type': 'Point',
@@ -1266,7 +1266,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Morocco, Marrakesh',
             'localname': 'مراكش',
             'placeType': 'Future',
-            'description': `🤞 Future Location. A major city in Morocco known for its historic medina and vibrant souks.`
+            'description': `🤞 Future Location. A major city in Morocco known for its historic medina and vibrant souks. Shopping in the souks is a full-contact sport in which haggling isn't just allowed, it's expected.`
         },
         'geometry': {
             'type': 'Point',
@@ -1308,7 +1308,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Norway, Oslo',
             'localname': null,
             'placeType': 'Future',
-            'description': `🤞 Future Location. The capital and most populous city of Norway.`
+            'description': `🤞 Future Location. The capital and most populous city of Norway. It's where the Nobel Peace Prize is awarded. The other Nobel Prizes are handed out in Stockholm, in case Sweden asks.`
         },
         'geometry': {
             'type': 'Point',
@@ -1322,7 +1322,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Pakistan, Karachi',
             'localname': 'کراچی',
             'placeType': 'Future',
-            'description': `🤞 Future Location. I'm curious to visit Pakistan's largest city and financial hub, known for its diverse culture and historic landmarks like the Mazar-e-Quaid.`
+            'description': `🤞 Future Location. I'm curious to visit Pakistan's largest city and financial hub, known for its diverse culture and historic landmarks like the Mazar-e-Quaid. With well over 15 million people, it's one of the largest cities in the world, so "curious to visit" will require comfortable shoes.`
         },
         'geometry': {
             'type': 'Point',
@@ -1336,7 +1336,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Pakistan, Lahore',
             'localname': 'لاہور',
             'placeType': 'Future',
-            'description': `🤞 Future Location. Lahore is Pakistan's cultural capital, renowned for the Badshahi Mosque, Lahore Fort, and vibrant food scene along the famous Food Street.`
+            'description': `🤞 Future Location. Lahore is Pakistan's cultural capital, renowned for the Badshahi Mosque, Lahore Fort, and vibrant food scene along the famous Food Street. A Punjabi saying goes: "Whoever hasn't seen Lahore hasn't been born." Clearly an oversight that needs correcting.`
         },
         'geometry': {
             'type': 'Point',
@@ -1350,7 +1350,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Panama, Panama City',
             'localname': null,
             'placeType': 'Future',
-            'description': `🤞 Future Location. The capital and largest city of Panama, known for the Panama Canal.`
+            'description': `🤞 Future Location. The capital and largest city of Panama, known for the Panama Canal. Where else can you watch giant ships climb up and down a staircase of water?`
         },
         'geometry': {
             'type': 'Point',
@@ -1364,7 +1364,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Peru, Lima',
             'localname': null,
             'placeType': 'Future',
-            'description': `🤞 Future Location. Lima's Historic Center is a UNESCO World Heritage Site. Founded in the 1500s, the city retains significant historical value despite the destruction of many original structures.`
+            'description': `🤞 Future Location. Lima's Historic Center is a UNESCO World Heritage Site. Founded in the 1500s, the city retains significant historical value despite the destruction of many original structures. Lima is widely ranked among the food capitals of the world, so the historic center will have to compete with lunch.`
         },
         'geometry': {
             'type': 'Point',
@@ -1378,7 +1378,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Portugal, Lisbon',
             'localname': 'Lisboa',
             'placeType': 'Future',
-            'description': `🤞 Future Location. Portugal's capital city, renowned for its historic architecture, scenic views, and culinary traditions.`
+            'description': `🤞 Future Location. Portugal's capital city, renowned for its historic architecture, scenic views, and culinary traditions. The city is built on seven hills, so the pastéis de nata aren't just a treat, they're fuel.`
         },
         'geometry': {
             'type': 'Point',
@@ -1392,7 +1392,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Puerto Rico, San Juan',
             'localname': null,
             'placeType': 'Future',
-            'description': `🤞 Future Location. The capital and most populous city of Puerto Rico.`
+            'description': `🤞 Future Location. The capital and most populous city of Puerto Rico. Its old city fortifications date back to the 1500s, and the piña colada is said to have been invented here, so history and refreshments are both covered.`
         },
         'geometry': {
             'type': 'Point',
@@ -1434,7 +1434,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'South Korea, Seoul',
             'localname': '서울시',
             'placeType': 'Future',
-            'description': `🤞 Future Location. The capital and largest metropolis of South Korea.`
+            'description': `🤞 Future Location. The capital and largest metropolis of South Korea. About half of South Korea's population lives in the Seoul metropolitan area, which makes it, quite literally, the place to be.`
         },
         'geometry': {
             'type': 'Point',
@@ -1462,7 +1462,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Sweden, Stockholm',
             'localname': null,
             'placeType': 'Future',
-            'description': `🤞 Future Location. Sweden's capital, built on 14 islands connected by over 50 bridges.`
+            'description': `🤞 Future Location. Sweden's capital, built on 14 islands connected by over 50 bridges. It's home to the Vasa, a warship that sank on its maiden voyage in 1628 after about 1,300 meters and now has one of Scandinavia's most popular museums. Talk about a comeback.`
         },
         'geometry': {
             'type': 'Point',
@@ -1490,7 +1490,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Tanzania, Mount Kilimanjaro',
             'localname': null,
             'placeType': 'Future',
-            'description': `🤞 Future Location. Africa's highest peak and the world's tallest free-standing mountain.`
+            'description': `🤞 Future Location. Africa's highest peak and the world's tallest free-standing mountain. It can be climbed without technical mountaineering gear, a reassurance that sounds much better from the bottom.`
         },
         'geometry': {
             'type': 'Point',
@@ -1504,7 +1504,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Thailand, Bangkok',
             'localname': 'กรุงเทพมหานคร',
             'placeType': 'Future',
-            'description': `🤞 Future Location. Interested in exploring Thailand's vibrant capital city as an introduction to the country.`
+            'description': `🤞 Future Location. Interested in exploring Thailand's vibrant capital city as an introduction to the country. Its full ceremonial name is one of the longest place names in the world, so "Bangkok" is very much the abbreviated version.`
         },
         'geometry': {
             'type': 'Point',
@@ -1518,7 +1518,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Turkey, Istanbul',
             'localname': null,
             'placeType': 'Future',
-            'description': `🤞 Future Location. A transcontinental city straddling Europe and Asia, known for its rich history and cultural heritage.`
+            'description': `🤞 Future Location. A transcontinental city straddling Europe and Asia, known for its rich history and cultural heritage. The Grand Bazaar has around 4,000 shops, so "just a quick look around" is a myth.`
         },
         'geometry': {
             'type': 'Point',
@@ -1532,7 +1532,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United Kingdom, Bath',
             'localname': null,
             'placeType': 'Future',
-            'description': `🤞 Future Location. A historic spa city in Somerset, England, known for its Roman-built baths and Georgian architecture.`
+            'description': `🤞 Future Location. A historic spa city in Somerset, England, known for its Roman-built baths and Georgian architecture. The Romans built the baths nearly 2,000 years ago. You can no longer bathe in them, but you can look at them very longingly.`
         },
         'geometry': {
             'type': 'Point',
@@ -1546,7 +1546,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United Kingdom, Belfast',
             'localname': 'Béal Feirste',
             'placeType': 'Future',
-            'description': `🤞 Future Location. The capital and largest city of Northern Ireland.`
+            'description': `🤞 Future Location. The capital and largest city of Northern Ireland. It's where the Titanic was built, and locals have a ready answer for that: "She was fine when she left here."`
         },
         'geometry': {
             'type': 'Point',
@@ -1560,7 +1560,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United Kingdom, Cardiff',
             'localname': 'Caerdydd',
             'placeType': 'Future',
-            'description': `🤞 Future Location. The capital city of Wales, planned as part of a comprehensive tour of the United Kingdom and Ireland.`
+            'description': `🤞 Future Location. The capital city of Wales, planned as part of a comprehensive tour of the United Kingdom and Ireland. Cardiff Castle traces its origins to a Roman fort, so it has been waiting for visitors for quite a while.`
         },
         'geometry': {
             'type': 'Point',
@@ -1574,7 +1574,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United Kingdom, Edinburgh',
             'localname': null,
             'placeType': 'Future',
-            'description': `🤞 Future Location. Scotland's capital city, renowned for its historic and cultural attractions.`
+            'description': `🤞 Future Location. Scotland's capital city, renowned for its historic and cultural attractions. Every August it hosts the Fringe, the world's largest arts festival, and the city's population roughly doubles.`
         },
         'geometry': {
             'type': 'Point',
@@ -1588,7 +1588,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United Kingdom, Glasgow',
             'localname': 'Glesca',
             'placeType': 'Future',
-            'description': `🤞 Future Location. Scotland's largest city, known for its Victorian architecture and vibrant cultural scene.`
+            'description': `🤞 Future Location. Scotland's largest city, known for its Victorian architecture and vibrant cultural scene. The Duke of Wellington statue outside the Gallery of Modern Art has worn a traffic cone on its head since the 1980s, and Glaswegians will not hear of it being removed.`
         },
         'geometry': {
             'type': 'Point',
@@ -1630,7 +1630,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United Kingdom, Port Isaac',
             'localname': null,
             'placeType': 'Future',
-            'description': `🤞 Future Location. A picturesque fishing village on the north Cornwall coast, filming location for the television series "Doc Martin".`
+            'description': `🤞 Future Location. A picturesque fishing village on the north Cornwall coast, filming location for the television series "Doc Martin". Doc Martin's surgery is a real private house, so please resist the urge to knock and ask for a diagnosis.`
         },
         'geometry': {
             'type': 'Point',
@@ -2190,7 +2190,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'US Virgin Islands, Charlotte Amalie',
             'localname': null,
             'placeType': 'Future',
-            'description': `🤞 Future Location. The capital of the US Virgin Islands, known for its pristine beaches, turquoise waters, and Caribbean cuisine.`
+            'description': `🤞 Future Location. The capital of the US Virgin Islands, known for its pristine beaches, turquoise waters, and Caribbean cuisine. As a US territory, it requires no passport for US citizens, so the only real obstacle is the airfare.`
         },
         'geometry': {
             'type': 'Point',
@@ -2204,7 +2204,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Vietnam, Hanoi',
             'localname': 'Hà Nội',
             'placeType': 'Future',
-            'description': `🤞 Future Location. Vietnam's capital city, known for its centuries-old architecture and rich cultural heritage.`
+            'description': `🤞 Future Location. Vietnam's capital city, known for its centuries-old architecture and rich cultural heritage. The city has millions of motorbikes, so crossing the street is an art form: walk slowly, steadily, and with faith.`
         },
         'geometry': {
             'type': 'Point',
@@ -2218,7 +2218,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Vietnam, Ho Chi Minh City/Saigon',
             'localname': 'Thành phố Hồ Chí Minh/Sài Gòn',
             'placeType': 'Future',
-            'description': `🤞 Future Location. Vietnam's largest city, particularly interested in exploring the vibrant Bùi Viện street area.`
+            'description': `🤞 Future Location. Vietnam's largest city. Particularly interested in exploring the Bùi Viện street area, famous for being loud, late, and lively.`
         },
         'geometry': {
             'type': 'Point',
