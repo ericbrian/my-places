@@ -21,7 +21,9 @@ export function PlacePopup({ place, onClose }: { place: SelectedPlace; onClose: 
         >
             <div style={categoryStyle(place.placeType)}>
                 <div className="popup-header">
-                    <div className="popup-icon">{category.icon}</div>
+                    <div className="popup-icon">
+                        <category.Icon size={22} />
+                    </div>
                     <div className="popup-title">
                         <h3>{place.place}</h3>
                         {place.localname && <h4>{place.localname}</h4>}

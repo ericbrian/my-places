@@ -12,6 +12,7 @@ import { MapMarker } from "./MapMarker";
 import { ClusterMarker } from "./ClusterMarker";
 import { PlacePopup, type SelectedPlace } from "./PlacePopup";
 import { ControlPanel } from "./ControlPanel";
+import { MapIcon } from "./icons";
 
 type LngLatBounds = [[number, number], [number, number]];
 
@@ -85,7 +86,7 @@ function MapComponent() {
             mapboxAccessToken={mapboxAccessToken}
             onMove={(evt) => setViewState(evt.viewState)}
             style={{ width: "100vw", height: "100vh" }}
-            mapStyle="mapbox://styles/mapbox/streets-v12"
+            mapStyle="mapbox://styles/mapbox/light-v11"
             projection="mercator"
             maxBounds={bounds.maxBounds}
             minZoom={0}
@@ -138,7 +139,7 @@ function MapComponent() {
 
             <div className="glass-panel site-title">
                 <h1>
-                    <span className="site-title-icon">🗺️</span>
+                    <MapIcon className="site-title-icon" size={24} />
                     {siteTitle}
                 </h1>
             </div>

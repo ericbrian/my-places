@@ -6,10 +6,11 @@ This project is a personal map application that showcases significant locations 
 
 -   **Interactive Map**: Uses Mapbox GL to display a world map.
 -   **Categorized Places**: Locations are categorized as:
-    -   🏠 **Home**: Places I've lived.
-    -   💼 **Work**: Places I've worked.
-    -   🎉 **Travel**: Places I've visited for leisure.
-    -   ⭐ **Future**: Places I plan to visit.
+    -   **Birth**: Where I was born.
+    -   **Home**: Places I've lived.
+    -   **Work**: Places I've worked.
+    -   **Travel**: Places I've visited for leisure.
+    -   **Future**: Places I plan to visit.
 -   **Pop-up Information**: Clicking on a location marker displays a pop-up with more details about the place.
 -   **Dynamic Sizing**: The map automatically adjusts to fit all the markers when the page loads.
 -   **Category Filters**: Each category can be toggled on and off from the control panel ("Future" starts hidden).

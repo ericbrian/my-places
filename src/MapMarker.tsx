@@ -10,12 +10,12 @@ interface MapMarkerProps {
 
 /** Teardrop pin with a hover / selected tooltip. Click handling lives on the parent <Marker>. */
 export function MapMarker({ place, localname, placeType, isSelected = false }: MapMarkerProps) {
-    const { icon, color } = CATEGORIES[placeType];
+    const { Icon, color } = CATEGORIES[placeType];
 
     return (
         <div className={`map-marker${isSelected ? " is-selected" : ""}`} style={categoryStyle(placeType)}>
             <div className="marker-tooltip">
-                <span>{icon}</span>
+                <Icon size={14} />
                 <div className="marker-tooltip-text">
                     <span>{place}</span>
                     {localname && <span className="marker-tooltip-localname">{localname}</span>}
@@ -29,18 +29,7 @@ export function MapMarker({ place, localname, placeType, isSelected = false }: M
                     stroke="#ffffff"
                     strokeWidth="1.5"
                 />
-                <text
-                    x="17"
-                    y="16.5"
-                    textAnchor="middle"
-                    dominantBaseline="central"
-                    fontSize="20"
-                    fontWeight="bold"
-                    fill="#ffffff"
-                    pointerEvents="none"
-                >
-                    {icon}
-                </text>
+                <Icon x={8} y={7} size={18} color="#ffffff" strokeWidth={2.25} />
             </svg>
         </div>
     );
