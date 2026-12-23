@@ -86,8 +86,8 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Liege, Belgium',
-            'sortBy': 'Belgium, Liege',
+            'place': 'Liège, Belgium',
+            'sortBy': 'Belgium, Liège',
             'localname': 'Lüttich/Liège',
             'placeType': 'Work',
             'description': `Business travel destination for Agusta Aerospace partnership meetings with TeamCo at the local airport.`
@@ -216,7 +216,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'France, Colmar',
             'localname': null,
             'placeType': 'Travel',
-            'description': `A picturesque town in the Alsace region of France, known for its well-preserved medieval and early Renaissance architecture. Visited with my schools marching band.`
+            'description': `A picturesque town in the Alsace region of France, known for its well-preserved medieval and early Renaissance architecture. Visited with my school's marching band.`
         },
         'geometry': {
             'type': 'Point',
@@ -510,7 +510,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Hassloch',
             'localname': 'Haßloch',
             'placeType': 'Home',
-            'description': `Former residence in the Rhineland-Palatinate region. Once recognized as Germany's smallest city, this was the family's home from 1974.`
+            'description': `Former residence in the Rhineland-Palatinate region. Famous as "Germany's largest village", this was the family's home from 1974.`
         },
         'geometry': {
             'type': 'Point',
@@ -534,8 +534,8 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Herren Chiemsee, Germany',
-            'sortBy': 'Germany, Herren Chiemsee',
+            'place': 'Herrenchiemsee, Germany',
+            'sortBy': 'Germany, Herrenchiemsee',
             'localname': null,
             'placeType': 'Travel',
             'description': `Visited the palace of Ludwig II, designed as a replica of the Palace of Versailles.`
@@ -580,7 +580,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Ludwigshafen am Rhein',
             'localname': null,
             'placeType': 'Birth',
-            'description': `An industrial city primarily known as the headquarters of BASF, the world's largest chemical producer. Among its cultural facilities is the Staatsphilharmonie Rheinland-Pfalz. It was the birthplace and final residence of former German Chancellor Helmut Kohl. My birthplace.`
+            'description': `An industrial city primarily known as the headquarters of BASF, the world's largest chemical producer. Among its cultural facilities is the Staatsphilharmonie Rheinland-Pfalz. It was the birthplace and final residence of former German Chancellor Helmut Kohl. This will go down in history as the birthplace of the author of this map.`
         },
         'geometry': {
             'type': 'Point',
@@ -594,7 +594,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Ludwigshafen am Rhein, Gartenstadt',
             'localname': null,
             'placeType': 'Home',
-            'description': `This will go down in history as the birthplace of the author of this map. A residential area in Ludwigshafen am Rhein, Germany, known for its garden city layout and green spaces.`
+            'description': `A residential area in Ludwigshafen am Rhein, Germany, known for its garden city layout and green spaces.`
         },
         'geometry': {
             'type': 'Point',
@@ -884,7 +884,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Antigua, Guatemala ',
+            'place': 'Antigua, Guatemala',
             'sortBy': 'Guatemala, Antigua',
             'localname': null,
             'placeType': 'Future',
@@ -1290,7 +1290,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
     {
         'type': 'Feature',
         'properties': {
-            'place': 'Rotterdam, Nederlanden',
+            'place': 'Rotterdam, Netherlands',
             'sortBy': 'Netherlands, Rotterdam',
             'localname': null,
             'placeType': 'Travel',
