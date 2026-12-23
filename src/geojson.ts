@@ -1,11 +1,13 @@
 import type { FeatureCollection, Point } from "geojson";
 
+export type PlaceType = 'Birth' | 'Home' | 'Work' | 'Travel' | 'Future';
+
 export interface PlaceProperties {
     place: string;
     /** Sort key in "Country, City[, Additional Specificity]" format (US: "United States, State, City[, Additional Specificity]"), used by `npm run sort-places`. */
     sortBy: string;
     localname: string | null;
-    placeType: 'Home' | 'Work' | 'Travel' | 'Future' | 'Birth';
+    placeType: PlaceType;
     description: string;
 }
 
