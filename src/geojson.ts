@@ -76,7 +76,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Belgium, Brussels',
             'localname': 'Bruxelles',
             'placeType': 'Work',
-            'description': `Location of the Agusta Aerospace branch headquarters, visited multiple times for business operations.`
+            'description': `Location of the Agusta Aerospace branch headquarters, visited multiple times on business. Belgium softens the blow of business travel with waffles, fries, and chocolate.`
         },
         'geometry': {
             'type': 'Point',
@@ -90,7 +90,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Belgium, Liège',
             'localname': 'Lüttich/Liège',
             'placeType': 'Work',
-            'description': `Business travel destination for Agusta Aerospace partnership meetings with TeamCo at the local airport.`
+            'description': `Business trips for Agusta Aerospace partnership meetings with TeamCo at the local airport. Meetings at the airport: the most efficient way to visit a city without actually seeing it.`
         },
         'geometry': {
             'type': 'Point',
@@ -398,7 +398,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Bonn',
             'localname': null,
             'placeType': 'Work',
-            'description': `Conducted business operations at the US Embassy while employed by Agusta Aerospace.`
+            'description': `Conducted business at the US Embassy while employed by Agusta Aerospace, back when the embassy was still in Bonn rather than Berlin. Bonn is also Beethoven's birthplace, so the meetings had a tough act to follow.`
         },
         'geometry': {
             'type': 'Point',
@@ -510,7 +510,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Hassloch',
             'localname': 'Haßloch',
             'placeType': 'Home',
-            'description': `Former residence in the Rhineland-Palatinate region. Famous as "Germany's largest village", this was the family's home from 1974.`
+            'description': `Former residence in the Rhineland-Palatinate region. Famous as "Germany's largest village", which is a bit like being the tallest short person in the room. The family's home from 1974.`
         },
         'geometry': {
             'type': 'Point',
@@ -580,7 +580,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Ludwigshafen am Rhein',
             'localname': null,
             'placeType': 'Birth',
-            'description': `An industrial city primarily known as the headquarters of BASF, the world's largest chemical producer. Among its cultural facilities is the Staatsphilharmonie Rheinland-Pfalz. It was the birthplace and final residence of former German Chancellor Helmut Kohl. This will go down in history as the birthplace of the author of this map.`
+            'description': `An industrial city best known as the headquarters of BASF, the world's largest chemical producer, and for being voted Germany's ugliest city in 2018 by viewers of the TV satire show extra 3. The city took it in stride and now runs "Germany's Ugliest City Tours". Culturally, it offers the Staatsphilharmonie Rheinland-Pfalz; historically, it produced Chancellor Helmut Kohl, who was born here and lived here until the end. Then it produced something far more attractive: this will go down in history as the birthplace of the author of this map.`
         },
         'geometry': {
             'type': 'Point',
@@ -594,7 +594,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Ludwigshafen am Rhein, Gartenstadt',
             'localname': null,
             'placeType': 'Home',
-            'description': `A residential area in Ludwigshafen am Rhein, Germany, known for its garden city layout and green spaces.`
+            'description': `A residential area in Ludwigshafen am Rhein, known for its garden city layout and green spaces. In other words: Ludwigshafen, but with more trees.`
         },
         'geometry': {
             'type': 'Point',
@@ -622,7 +622,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Mannheim',
             'localname': null,
             'placeType': 'Home',
-            'description': `Former residence and location of first independent apartment.`
+            'description': `Former residence and site of my first independent apartment. Mannheim's city center is laid out in a grid of lettered squares, with addresses like "Q5", so even finding a friend's place feels like a game of Battleship.`
         },
         'geometry': {
             'type': 'Point',
@@ -650,7 +650,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Munich',
             'localname': 'München',
             'placeType': 'Home',
-            'description': `Bavaria's capital city, former residence during university studies. One of Germany's major cultural and economic centers.`
+            'description': `Bavaria's capital and one of Germany's major cultural and economic centers. Former residence during my university studies, in a city where the beer gardens are serious competition for the lecture halls.`
         },
         'geometry': {
             'type': 'Point',
@@ -678,7 +678,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Mutterstadt',
             'localname': null,
             'placeType': 'Home',
-            'description': `A quiet town in the Rhineland-Palatinate region that I called home for several years.`
+            'description': `A quiet town in the Rhineland-Palatinate region that I called home for several years. "Quiet" is doing a lot of work in that sentence.`
         },
         'geometry': {
             'type': 'Point',
@@ -692,7 +692,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Neuhofen',
             'localname': null,
             'placeType': 'Home',
-            'description': `One of the many charming communities in the Rhine valley where I lived.`
+            'description': `One of the many charming communities in the Rhine valley where I lived. The Rhine valley has plenty of them, and I made a decent attempt at trying them all.`
         },
         'geometry': {
             'type': 'Point',
@@ -734,7 +734,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Germany, Seckenheim',
             'localname': null,
             'placeType': 'Work',
-            'description': `District of Mannheim where offices were located during employment with Agusta Aerospace and Raytheon Aerospace.`
+            'description': `District of Mannheim where my offices were during my time with both Agusta Aerospace and Raytheon Aerospace. Two employers, one district: the commute stayed delightfully familiar.`
         },
         'geometry': {
             'type': 'Point',
@@ -1028,7 +1028,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Italy, Livorno',
             'localname': null,
             'placeType': 'Work',
-            'description': `Business destination during employment at Raytheon for inventory verification of high-value assets.`
+            'description': `Business trip for Raytheon to verify an inventory of high-value assets. Counting expensive things on the Tuscan coast: as work assignments go, it could have been worse.`
         },
         'geometry': {
             'type': 'Point',
@@ -1140,7 +1140,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Italy, Vicenza',
             'localname': null,
             'placeType': 'Work',
-            'description': `Business destination for Raytheon Aerospace office visits.`
+            'description': `Business destination for visits to the Raytheon Aerospace office. Vicenza is the city of the architect Andrea Palladio, so even a business trip came with a side of Renaissance.`
         },
         'geometry': {
             'type': 'Point',
@@ -1238,7 +1238,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'Mexico, Mexico City, Hilton Mexico City Reforma',
             'localname': 'Ciudad de México',
             'placeType': 'Work',
-            'description': `Attended The Nature Conservancy's Science Conference in 2024.`
+            'description': `Attended The Nature Conservancy's Science Conference here in 2024. Mexico City sits about 2,240 m (7,350 ft) above sea level, so the conference came with complimentary altitude.`
         },
         'geometry': {
             'type': 'Point',
@@ -1602,7 +1602,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United Kingdom, Leeds',
             'localname': null,
             'placeType': 'Upcoming',
-            'description': `Planned trip to Leeds in West Yorkshire, United Kingdom, a vibrant cultural and historic city known for its Victorian arcades, Royal Armouries Museum, and proximity to the Yorkshire Dales.`
+            'description': `Planned trip to Leeds in West Yorkshire, a lively, historic city known for its Victorian arcades, the Royal Armouries Museum, and being close enough to the Yorkshire Dales to feel outdoorsy without having to go camping.`
         },
         'geometry': {
             'type': 'Point',
@@ -1644,7 +1644,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United Kingdom, York',
             'localname': null,
             'placeType': 'Upcoming',
-            'description': `Planned trip to York in North Yorkshire, United Kingdom, a historic walled city renowned for York Minster, the medieval Shambles, and its Roman and Viking heritage.`
+            'description': `Planned trip to York in North Yorkshire, a walled city with York Minster, the medieval Shambles, and Roman and Viking heritage. Both the Romans and the Vikings wanted York, so it's probably worth a look.`
         },
         'geometry': {
             'type': 'Point',
@@ -1686,7 +1686,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, California, Carpinteria',
             'localname': null,
             'placeType': 'Home',
-            'description': `Residential location in coastal Southern California.`
+            'description': `Residential location in coastal Southern California. Its beach is known as the "World's Safest Beach", which is a reassuring thing to have as a neighbor.`
         },
         'geometry': {
             'type': 'Point',
@@ -1714,7 +1714,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, California, Salinas',
             'localname': null,
             'placeType': 'Home',
-            'description': `City in California's Central Coast region, birthplace of family member.`
+            'description': `City in California's Central Coast region and birthplace of a family member. Also the birthplace of John Steinbeck, but we know which birth matters more around here.`
         },
         'geometry': {
             'type': 'Point',
@@ -1742,7 +1742,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, California, Santa Barbara/Goleta',
             'localname': null,
             'placeType': 'Home',
-            'description': `Former residential location in California's Central Coast region.`
+            'description': `Former residence in California's Central Coast region, home of the kind of weather that makes everyone else's weather look like a clerical error.`
         },
         'geometry': {
             'type': 'Point',
@@ -1756,7 +1756,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, California, Ventura',
             'localname': null,
             'placeType': 'Home',
-            'description': `Former residential location in coastal Southern California.`
+            'description': `Former residence in coastal Southern California. Sun, surf, and the 101 freeway, in roughly that order.`
         },
         'geometry': {
             'type': 'Point',
@@ -1784,7 +1784,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, Colorado, Denver',
             'localname': null,
             'placeType': 'Work',
-            'description': `Attended a team retreat in Colorado's capital city. Travel was affected by a presidential visit during departure.`
+            'description': `Attended a team retreat in Colorado's capital. Getting home was complicated by a presidential visit, which is a pretty impressive excuse for running late.`
         },
         'geometry': {
             'type': 'Point',
@@ -1840,7 +1840,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, Florida, Jupiter',
             'localname': null,
             'placeType': 'Work',
-            'description': `Location of a departmental team retreat. We spent time at the Blowing Rocks Preserve, which is a stunning natural site on the Atlantic coast.`
+            'description': `Location of a departmental team retreat, including time at the Blowing Rocks Preserve, a stunning natural site on the Atlantic coast. Yes, the town is called Jupiter. No, the retreat was not in space.`
         },
         'geometry': {
             'type': 'Point',
@@ -1910,7 +1910,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, Georgia, Atlanta',
             'localname': null,
             'placeType': 'Upcoming',
-            'description': `Planned work trip to Atlanta, Georgia in the Greater Atlanta Metro Area.`
+            'description': `Planned work trip to the Greater Atlanta Metro Area, a place with dozens of streets named Peachtree, which makes getting lost practically a local tradition.`
         },
         'geometry': {
             'type': 'Point',
@@ -1924,7 +1924,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, Illinois, Chicago',
             'localname': null,
             'placeType': 'Work',
-            'description': `Attended a professional conference in this major midwestern city. Notable for its distinctive architecture and diverse culinary scene. Also, when there, try the Vienna hotdog with everything on it. Very delicious at Portillo's!`
+            'description': `Attended a professional conference in this major Midwestern city, notable for its distinctive architecture and diverse culinary scene. Pro tip: get the Vienna hot dog with everything on it at Portillo's. Very delicious. Do not ask for ketchup.`
         },
         'geometry': {
             'type': 'Point',
@@ -1952,7 +1952,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, Kansas, Wichita',
             'localname': null,
             'placeType': 'Home',
-            'description': `Former residence in Kansas, initial US relocation through Raytheon Aerospace.`
+            'description': `Former residence in Kansas and my first US home, thanks to a relocation through Raytheon Aerospace. From the Rhineland to Kansas: noticeably fewer castles, considerably more horizon.`
         },
         'geometry': {
             'type': 'Point',
@@ -1966,7 +1966,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, Maryland, Annapolis',
             'localname': null,
             'placeType': 'Work',
-            'description': `Attended a corporate IT department meeting in this historic Maryland capital city.`
+            'description': `Attended a corporate IT department meeting in Maryland's historic capital. A city famous for sailboats and colonial charm, hosting a meeting famous for being an IT meeting.`
         },
         'geometry': {
             'type': 'Point',
@@ -1994,7 +1994,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, Massachusetts, Boston',
             'localname': null,
             'placeType': 'Work',
-            'description': `Attended a professional conference in this historic Massachusetts capital with my former coworker, Sally.`
+            'description': `Attended a professional conference in Massachusetts' historic capital with my former coworker, Sally. Boston: where the history is old, the accents are strong, and the conference was, thankfully, indoors.`
         },
         'geometry': {
             'type': 'Point',
@@ -2008,7 +2008,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, Mississippi, Olive Branch',
             'localname': null,
             'placeType': 'Work',
-            'description': `Attended The Nature Conservancy's Science Conference in October 2011.`
+            'description': `Attended The Nature Conservancy's Science Conference in October 2011, in what may be the most peaceful-sounding town name on this map.`
         },
         'geometry': {
             'type': 'Point',
@@ -2134,7 +2134,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, Virginia, Alexandria',
             'localname': null,
             'placeType': 'Home',
-            'description': `A historic city on the Potomac River, located just south of Washington, DC. Known for its well-preserved Old Town district featuring brick sidewalks and 18th- and 19th-century architecture.`
+            'description': `A historic city on the Potomac River, just south of Washington, DC. Its Old Town has brick sidewalks and 18th- and 19th-century architecture, so you can walk through history and, if you're not careful, trip over it.`
         },
         'geometry': {
             'type': 'Point',
@@ -2148,7 +2148,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, Virginia, Arlington',
             'localname': null,
             'placeType': 'Work',
-            'description': `Primary work location in the Washington, DC metropolitan area.`
+            'description': `Primary work location in the Washington, DC metropolitan area, where commuting teaches you that 10 miles is a unit of time, not distance.`
         },
         'geometry': {
             'type': 'Point',
@@ -2176,7 +2176,7 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'sortBy': 'United States, Virginia, Virginia Beach',
             'localname': null,
             'placeType': 'Home',
-            'description': `Former residence on Virginia's Atlantic coast, relocated here through work transfer.`
+            'description': `Former residence on Virginia's Atlantic coast, courtesy of a work transfer. As transfers go, "move to the beach" is hard to complain about.`
         },
         'geometry': {
             'type': 'Point',
