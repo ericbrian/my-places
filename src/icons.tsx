@@ -51,6 +51,14 @@ export const SparkleIcon = makeIcon(
     </>,
 );
 
+export const CalendarIcon = makeIcon(
+    <>
+        <rect x="3" y="4" width="18" height="18" rx="2" />
+        <path d="M16 2v4M8 2v4M3 10h18" />
+        <path d="m9 16 2 2 4-4" />
+    </>,
+);
+
 export const MapIcon = makeIcon(
     <>
         <path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z" />

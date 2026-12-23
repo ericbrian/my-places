@@ -10,7 +10,8 @@ This project is a personal map application that showcases significant locations 
     -   **Home**: Places I've lived.
     -   **Work**: Places I've worked.
     -   **Travel**: Places I've visited for leisure.
-    -   **Future**: Places I plan to visit.
+    -   **Upcoming**: Trips that are booked.
+    -   **Future**: Places I'd like to visit someday.
 -   **Pop-up Information**: Clicking on a location marker displays a pop-up with more details about the place.
 -   **Dynamic Sizing**: The map automatically adjusts to fit all the markers when the page loads.
 -   **Category Filters**: Each category can be toggled on and off from the control panel ("Future" starts hidden).

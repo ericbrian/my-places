@@ -1,6 +1,6 @@
 import type { FeatureCollection, Point } from "geojson";
 
-export type PlaceType = 'Birth' | 'Home' | 'Work' | 'Travel' | 'Future';
+export type PlaceType = 'Birth' | 'Home' | 'Work' | 'Travel' | 'Upcoming' | 'Future';
 
 export interface PlaceProperties {
     place: string;
@@ -1601,8 +1601,8 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'place': 'Leeds, England',
             'sortBy': 'United Kingdom, Leeds',
             'localname': null,
-            'placeType': 'Future',
-            'description': `🤞 Future Location. Planned trip to Leeds in West Yorkshire, United Kingdom, a vibrant cultural and historic city known for its Victorian arcades, Royal Armouries Museum, and proximity to the Yorkshire Dales.`
+            'placeType': 'Upcoming',
+            'description': `Planned trip to Leeds in West Yorkshire, United Kingdom, a vibrant cultural and historic city known for its Victorian arcades, Royal Armouries Museum, and proximity to the Yorkshire Dales.`
         },
         'geometry': {
             'type': 'Point',
@@ -1643,8 +1643,8 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'place': 'York, England',
             'sortBy': 'United Kingdom, York',
             'localname': null,
-            'placeType': 'Future',
-            'description': `🤞 Future Location. Planned trip to York in North Yorkshire, United Kingdom, a historic walled city renowned for York Minster, the medieval Shambles, and its Roman and Viking heritage.`
+            'placeType': 'Upcoming',
+            'description': `Planned trip to York in North Yorkshire, United Kingdom, a historic walled city renowned for York Minster, the medieval Shambles, and its Roman and Viking heritage.`
         },
         'geometry': {
             'type': 'Point',
@@ -1909,8 +1909,8 @@ const geoJson: FeatureCollection<Point, PlaceProperties> = {
             'place': 'Atlanta, Georgia',
             'sortBy': 'United States, Georgia, Atlanta',
             'localname': null,
-            'placeType': 'Future',
-            'description': `🤞 Future Location. Planned work trip to Atlanta, Georgia in the Greater Atlanta Metro Area.`
+            'placeType': 'Upcoming',
+            'description': `Planned work trip to Atlanta, Georgia in the Greater Atlanta Metro Area.`
         },
         'geometry': {
             'type': 'Point',
